@@ -14,11 +14,11 @@
     "date": "2026-10-12"
   },
   "latest_track": {
-    "timestamp": "2026-11-28T16:05:14.586Z",
-    "track_name": "Mundo Nuevo",
+    "timestamp": "2026-11-28T19:18:58.630Z",
+    "track_name": "Mio Cristo Piange Diamanti",
     "album_name": "LUX (Complete Works)",
     "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
-    "spotify_url": "https://open.spotify.com/track/1uRF6PMGde0D7uB73bni1d",
+    "spotify_url": "https://open.spotify.com/track/0zJxp7ndkNCwE2zjfmnnBZ",
     "album_url": "https://open.spotify.com/album/3goLwu2fkSSmghikOcVufU"
   },
   "streak_tracks": [
@@ -28,10 +28,18 @@
       "album_name": "LUX (Complete Works)",
       "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
       "spotify_url": "https://open.spotify.com/track/1uRF6PMGde0D7uB73bni1d"
+    },
+    {
+      "played_at": "2026-11-28T19:18:58.630Z",
+      "track_name": "Mio Cristo Piange Diamanti",
+      "album_name": "LUX (Complete Works)",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
+      "spotify_url": "https://open.spotify.com/track/0zJxp7ndkNCwE2zjfmnnBZ"
     }
   ],
   "last_successful_run": "2026-11-27T23:00:55.309Z",
   "tracked_timestamps": [
+    "2026-11-28T19:18:58.630Z",
     "2026-11-28T16:05:14.586Z",
     "2026-11-26T08:31:39.840Z",
     "2026-11-26T08:28:24.323Z",
@@ -330,7 +338,6 @@
     "2026-09-30T18:06:57.525Z",
     "2026-09-30T18:04:54.823Z",
     "2026-09-30T18:02:33.560Z",
-    "2026-09-30T17:59:20.711Z",
-    "2026-09-30T17:57:31.087Z"
+    "2026-09-30T17:59:20.711Z"
   ]
 }
