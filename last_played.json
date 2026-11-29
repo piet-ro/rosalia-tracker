@@ -14,12 +14,12 @@
     "date": "2026-10-12"
   },
   "latest_track": {
-    "timestamp": "2026-11-29T10:23:40.639Z",
-    "track_name": "Berghain",
-    "album_name": "LUX (Complete Works)",
-    "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
-    "spotify_url": "https://open.spotify.com/track/6ZBJc582Szb5UGV3VDgrkh",
-    "album_url": "https://open.spotify.com/album/3goLwu2fkSSmghikOcVufU"
+    "timestamp": "2026-11-29T10:42:17.364Z",
+    "track_name": "Where Is Gone?",
+    "album_name": "Where Is Gone?",
+    "album_art": "https://i.scdn.co/image/ab67616d0000b273912db68812b0772fa5c1b4b8",
+    "spotify_url": "https://open.spotify.com/track/6ZH1yeWUf3Xp2XO0EZk91i",
+    "album_url": "https://open.spotify.com/album/74eJeDyGg3BlPsBJIU1Ymi"
   },
   "streak_tracks": [
     {
@@ -42,10 +42,26 @@
       "album_name": "LUX (Complete Works)",
       "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
       "spotify_url": "https://open.spotify.com/track/6ZBJc582Szb5UGV3VDgrkh"
+    },
+    {
+      "played_at": "2026-11-29T10:33:17.294Z",
+      "track_name": "Where Is Gone?",
+      "album_name": "Where Is Gone?",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b273912db68812b0772fa5c1b4b8",
+      "spotify_url": "https://open.spotify.com/track/6ZH1yeWUf3Xp2XO0EZk91i"
+    },
+    {
+      "played_at": "2026-11-29T10:42:17.364Z",
+      "track_name": "Where Is Gone?",
+      "album_name": "Where Is Gone?",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b273912db68812b0772fa5c1b4b8",
+      "spotify_url": "https://open.spotify.com/track/6ZH1yeWUf3Xp2XO0EZk91i"
     }
   ],
   "last_successful_run": "2026-11-28T23:00:53.365Z",
   "tracked_timestamps": [
+    "2026-11-29T10:42:17.364Z",
+    "2026-11-29T10:33:17.294Z",
     "2026-11-29T10:23:40.639Z",
     "2026-11-28T19:18:58.630Z",
     "2026-11-28T16:05:14.586Z",
@@ -343,8 +359,6 @@
     "2026-09-30T20:29:42.432Z",
     "2026-09-30T20:25:38.642Z",
     "2026-09-30T18:10:48.274Z",
-    "2026-09-30T18:06:57.525Z",
-    "2026-09-30T18:04:54.823Z",
-    "2026-09-30T18:02:33.560Z"
+    "2026-09-30T18:06:57.525Z"
   ]
 }
