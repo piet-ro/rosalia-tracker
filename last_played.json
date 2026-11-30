@@ -14,11 +14,11 @@
     "date": "2026-10-12"
   },
   "latest_track": {
-    "timestamp": "2026-11-30T22:15:23.894Z",
-    "track_name": "Focu 'Ranni",
+    "timestamp": "2026-11-30T22:18:06.449Z",
+    "track_name": "Sauvignon Blanc",
     "album_name": "LUX (Complete Works)",
     "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
-    "spotify_url": "https://open.spotify.com/track/3aIGNjFJPjrGpe24OFMSUH",
+    "spotify_url": "https://open.spotify.com/track/76HbQAib8rYB6fPaz57Xh6",
     "album_url": "https://open.spotify.com/album/3goLwu2fkSSmghikOcVufU"
   },
   "streak_tracks": [
@@ -140,10 +140,18 @@
       "album_name": "LUX (Complete Works)",
       "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
       "spotify_url": "https://open.spotify.com/track/3aIGNjFJPjrGpe24OFMSUH"
+    },
+    {
+      "played_at": "2026-11-30T22:18:06.449Z",
+      "track_name": "Sauvignon Blanc",
+      "album_name": "LUX (Complete Works)",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
+      "spotify_url": "https://open.spotify.com/track/76HbQAib8rYB6fPaz57Xh6"
     }
   ],
   "last_successful_run": "2026-11-29T23:00:55.425Z",
   "tracked_timestamps": [
+    "2026-11-30T22:18:06.449Z",
     "2026-11-30T22:15:23.894Z",
     "2026-11-30T22:12:33.364Z",
     "2026-11-30T22:08:14.756Z",
@@ -442,7 +450,6 @@
     "2026-10-01T09:48:32.301Z",
     "2026-10-01T09:45:32.895Z",
     "2026-10-01T09:41:02.721Z",
-    "2026-10-01T09:36:54.249Z",
-    "2026-10-01T09:32:50.512Z"
+    "2026-10-01T09:36:54.249Z"
   ]
 }
