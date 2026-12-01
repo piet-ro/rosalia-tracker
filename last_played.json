@@ -14,11 +14,11 @@
     "date": "2026-10-12"
   },
   "latest_track": {
-    "timestamp": "2026-12-01T11:42:56.230Z",
-    "track_name": "LA COMBI VERSACE",
+    "timestamp": "2026-12-01T11:55:18.431Z",
+    "track_name": "SAOKO",
     "album_name": "MOTOMAMI",
     "album_art": "https://i.scdn.co/image/ab67616d0000b273ac8367a27c0eb7195dc3a58d",
-    "spotify_url": "https://open.spotify.com/track/5gCNf9wMVrYuM2fvfgLTlF",
+    "spotify_url": "https://open.spotify.com/track/2FYGZDfsAnNsrm1gVbyKnG",
     "album_url": "https://open.spotify.com/album/6jbtHi5R0jMXoliU2OS0lo"
   },
   "streak_tracks": [
@@ -343,10 +343,26 @@
       "album_name": "MOTOMAMI",
       "album_art": "https://i.scdn.co/image/ab67616d0000b273ac8367a27c0eb7195dc3a58d",
       "spotify_url": "https://open.spotify.com/track/5gCNf9wMVrYuM2fvfgLTlF"
+    },
+    {
+      "played_at": "2026-12-01T11:46:18.323Z",
+      "track_name": "SAKURA",
+      "album_name": "MOTOMAMI",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b273ac8367a27c0eb7195dc3a58d",
+      "spotify_url": "https://open.spotify.com/track/15pRGUlhmCxtewBs42ui1N"
+    },
+    {
+      "played_at": "2026-12-01T11:55:18.431Z",
+      "track_name": "SAOKO",
+      "album_name": "MOTOMAMI",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b273ac8367a27c0eb7195dc3a58d",
+      "spotify_url": "https://open.spotify.com/track/2FYGZDfsAnNsrm1gVbyKnG"
     }
   ],
   "last_successful_run": "2026-11-30T23:01:01.594Z",
   "tracked_timestamps": [
+    "2026-12-01T11:55:18.431Z",
+    "2026-12-01T11:46:18.323Z",
     "2026-12-01T11:42:56.230Z",
     "2026-12-01T11:40:15.494Z",
     "2026-12-01T11:39:09.157Z",
@@ -644,8 +660,6 @@
     "2026-10-06T20:17:34.420Z",
     "2026-10-06T20:08:24.310Z",
     "2026-10-06T11:28:59.866Z",
-    "2026-10-06T11:25:09.647Z",
-    "2026-10-06T11:22:40.255Z",
-    "2026-10-06T06:29:40.709Z"
+    "2026-10-06T11:25:09.647Z"
   ]
 }
