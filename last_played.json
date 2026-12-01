@@ -10,16 +10,16 @@
     "end_date": "2026-12-01"
   },
   "peak_volume": {
-    "count": 46,
-    "date": "2026-10-12"
+    "count": 47,
+    "date": "2026-12-01"
   },
   "latest_track": {
-    "timestamp": "2026-12-01T15:02:41.285Z",
-    "track_name": "Focu 'Ranni",
-    "album_name": "LUX (Complete Works)",
-    "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
-    "spotify_url": "https://open.spotify.com/track/3aIGNjFJPjrGpe24OFMSUH",
-    "album_url": "https://open.spotify.com/album/3goLwu2fkSSmghikOcVufU"
+    "timestamp": "2026-12-01T18:25:33.700Z",
+    "track_name": "CHICKEN TERIYAKI",
+    "album_name": "MOTOMAMI +",
+    "album_art": "https://i.scdn.co/image/ab67616d0000b2734494c44870e1de47d6461532",
+    "spotify_url": "https://open.spotify.com/track/5OzQJGSICWovSJI3OFydQ9",
+    "album_url": "https://open.spotify.com/album/3zbiiu3JTibw0esC7eoMXr"
   },
   "streak_tracks": [
     {
@@ -462,10 +462,26 @@
       "album_name": "LUX (Complete Works)",
       "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
       "spotify_url": "https://open.spotify.com/track/3aIGNjFJPjrGpe24OFMSUH"
+    },
+    {
+      "played_at": "2026-12-01T18:24:51.446Z",
+      "track_name": "Jeanne",
+      "album_name": "LUX (Complete Works)",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
+      "spotify_url": "https://open.spotify.com/track/7CTwREqLgmaxQngztZrJNd"
+    },
+    {
+      "played_at": "2026-12-01T18:25:33.700Z",
+      "track_name": "CHICKEN TERIYAKI",
+      "album_name": "MOTOMAMI +",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2734494c44870e1de47d6461532",
+      "spotify_url": "https://open.spotify.com/track/5OzQJGSICWovSJI3OFydQ9"
     }
   ],
   "last_successful_run": "2026-11-30T23:01:01.594Z",
   "tracked_timestamps": [
+    "2026-12-01T18:25:33.700Z",
+    "2026-12-01T18:24:51.446Z",
     "2026-12-01T15:02:41.285Z",
     "2026-12-01T14:59:50.222Z",
     "2026-12-01T14:57:32.178Z",
@@ -763,8 +779,6 @@
     "2026-10-12T08:32:00.287Z",
     "2026-10-12T08:27:30.071Z",
     "2026-10-12T08:23:21.560Z",
-    "2026-10-12T08:19:17.788Z",
-    "2026-10-12T08:15:27.035Z",
-    "2026-10-12T08:13:10.268Z"
+    "2026-10-12T08:19:17.788Z"
   ]
 }
