@@ -14,11 +14,11 @@
     "date": "2026-10-12"
   },
   "latest_track": {
-    "timestamp": "2026-12-01T14:44:32.276Z",
-    "track_name": "BIZCOCHITO",
+    "timestamp": "2026-12-01T14:59:50.222Z",
+    "track_name": "SAOKO",
     "album_name": "MOTOMAMI +",
     "album_art": "https://i.scdn.co/image/ab67616d0000b2734494c44870e1de47d6461532",
-    "spotify_url": "https://open.spotify.com/track/2RGIXMgdKl2t4zLqVYwPu4",
+    "spotify_url": "https://open.spotify.com/track/4n1WwhKzKHUX598tvU1wMu",
     "album_url": "https://open.spotify.com/album/3zbiiu3JTibw0esC7eoMXr"
   },
   "streak_tracks": [
@@ -420,10 +420,50 @@
       "album_name": "MOTOMAMI +",
       "album_art": "https://i.scdn.co/image/ab67616d0000b2734494c44870e1de47d6461532",
       "spotify_url": "https://open.spotify.com/track/2RGIXMgdKl2t4zLqVYwPu4"
+    },
+    {
+      "played_at": "2026-12-01T14:47:15.675Z",
+      "track_name": "HENTAI",
+      "album_name": "MOTOMAMI +",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2734494c44870e1de47d6461532",
+      "spotify_url": "https://open.spotify.com/track/7y1r8U18JSN93zZARYKfhT"
+    },
+    {
+      "played_at": "2026-12-01T14:51:28.180Z",
+      "track_name": "La Rumba Del Perdón",
+      "album_name": "LUX",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b27393ee2e2f2dfb7de9befcc164",
+      "spotify_url": "https://open.spotify.com/track/7o76sIawH9bRWsltcWfQfd"
+    },
+    {
+      "played_at": "2026-12-01T14:55:47.278Z",
+      "track_name": "La Yugular",
+      "album_name": "LUX",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b27393ee2e2f2dfb7de9befcc164",
+      "spotify_url": "https://open.spotify.com/track/7JKpS5rKsKWeVPZ0ojBqv9"
+    },
+    {
+      "played_at": "2026-12-01T14:57:32.178Z",
+      "track_name": "De Madrugá",
+      "album_name": "LUX",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b27393ee2e2f2dfb7de9befcc164",
+      "spotify_url": "https://open.spotify.com/track/3h64Lbm3TXMBSByfnRQyZE"
+    },
+    {
+      "played_at": "2026-12-01T14:59:50.222Z",
+      "track_name": "SAOKO",
+      "album_name": "MOTOMAMI +",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2734494c44870e1de47d6461532",
+      "spotify_url": "https://open.spotify.com/track/4n1WwhKzKHUX598tvU1wMu"
     }
   ],
   "last_successful_run": "2026-11-30T23:01:01.594Z",
   "tracked_timestamps": [
+    "2026-12-01T14:59:50.222Z",
+    "2026-12-01T14:57:32.178Z",
+    "2026-12-01T14:55:47.278Z",
+    "2026-12-01T14:51:28.180Z",
+    "2026-12-01T14:47:15.675Z",
     "2026-12-01T14:44:32.276Z",
     "2026-12-01T14:42:42.677Z",
     "2026-12-01T14:40:01.877Z",
@@ -718,11 +758,6 @@
     "2026-10-12T08:19:17.788Z",
     "2026-10-12T08:15:27.035Z",
     "2026-10-12T08:13:10.268Z",
-    "2026-10-11T08:59:21.183Z",
-    "2026-10-09T12:13:46.193Z",
-    "2026-10-07T07:53:52.725Z",
-    "2026-10-07T07:50:02.509Z",
-    "2026-10-07T07:46:44.038Z",
-    "2026-10-06T20:34:33.743Z"
+    "2026-10-11T08:59:21.183Z"
   ]
 }
