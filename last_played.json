@@ -14,12 +14,12 @@
     "date": "2026-10-12"
   },
   "latest_track": {
-    "timestamp": "2026-12-01T11:55:18.431Z",
-    "track_name": "SAOKO",
-    "album_name": "MOTOMAMI",
-    "album_art": "https://i.scdn.co/image/ab67616d0000b273ac8367a27c0eb7195dc3a58d",
-    "spotify_url": "https://open.spotify.com/track/2FYGZDfsAnNsrm1gVbyKnG",
-    "album_url": "https://open.spotify.com/album/6jbtHi5R0jMXoliU2OS0lo"
+    "timestamp": "2026-12-01T14:29:03.969Z",
+    "track_name": "CANDY",
+    "album_name": "MOTOMAMI +",
+    "album_art": "https://i.scdn.co/image/ab67616d0000b2734494c44870e1de47d6461532",
+    "spotify_url": "https://open.spotify.com/track/4AIA8hN351mjpB5lXfUsJH",
+    "album_url": "https://open.spotify.com/album/3zbiiu3JTibw0esC7eoMXr"
   },
   "streak_tracks": [
     {
@@ -357,10 +357,42 @@
       "album_name": "MOTOMAMI",
       "album_art": "https://i.scdn.co/image/ab67616d0000b273ac8367a27c0eb7195dc3a58d",
       "spotify_url": "https://open.spotify.com/track/2FYGZDfsAnNsrm1gVbyKnG"
+    },
+    {
+      "played_at": "2026-12-01T14:18:51.691Z",
+      "track_name": "Sexo, Violencia y Llantas",
+      "album_name": "LUX",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b27393ee2e2f2dfb7de9befcc164",
+      "spotify_url": "https://open.spotify.com/track/1dp0MRcrgCxEESP1LrF2yA"
+    },
+    {
+      "played_at": "2026-12-01T14:21:46.264Z",
+      "track_name": "LLYLM",
+      "album_name": "LLYLM",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b273b6d4e11d7348adfe385afae4",
+      "spotify_url": "https://open.spotify.com/track/2SiAcexM2p1yX6joESbehd"
+    },
+    {
+      "played_at": "2026-12-01T14:25:49.962Z",
+      "track_name": "Divinize",
+      "album_name": "LUX",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b27393ee2e2f2dfb7de9befcc164",
+      "spotify_url": "https://open.spotify.com/track/2JH26hQtnqWUNnQET8o2N1"
+    },
+    {
+      "played_at": "2026-12-01T14:29:03.969Z",
+      "track_name": "CANDY",
+      "album_name": "MOTOMAMI +",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2734494c44870e1de47d6461532",
+      "spotify_url": "https://open.spotify.com/track/4AIA8hN351mjpB5lXfUsJH"
     }
   ],
   "last_successful_run": "2026-11-30T23:01:01.594Z",
   "tracked_timestamps": [
+    "2026-12-01T14:29:03.969Z",
+    "2026-12-01T14:25:49.962Z",
+    "2026-12-01T14:21:46.264Z",
+    "2026-12-01T14:18:51.691Z",
     "2026-12-01T11:55:18.431Z",
     "2026-12-01T11:46:18.323Z",
     "2026-12-01T11:42:56.230Z",
@@ -656,10 +688,6 @@
     "2026-10-06T20:29:05.448Z",
     "2026-10-06T20:25:43.264Z",
     "2026-10-06T20:24:41.339Z",
-    "2026-10-06T20:21:38.174Z",
-    "2026-10-06T20:17:34.420Z",
-    "2026-10-06T20:08:24.310Z",
-    "2026-10-06T11:28:59.866Z",
-    "2026-10-06T11:25:09.647Z"
+    "2026-10-06T20:21:38.174Z"
   ]
 }
