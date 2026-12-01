@@ -14,11 +14,11 @@
     "date": "2026-10-12"
   },
   "latest_track": {
-    "timestamp": "2026-12-01T11:15:03.456Z",
-    "track_name": "BULERÍAS",
+    "timestamp": "2026-12-01T11:29:39.420Z",
+    "track_name": "DIABLO",
     "album_name": "MOTOMAMI",
     "album_art": "https://i.scdn.co/image/ab67616d0000b273ac8367a27c0eb7195dc3a58d",
-    "spotify_url": "https://open.spotify.com/track/5tmrMIajDQRBcJQPaoAGdk",
+    "spotify_url": "https://open.spotify.com/track/4QlMiL1BPCBzLfn1XbSkpg",
     "album_url": "https://open.spotify.com/album/6jbtHi5R0jMXoliU2OS0lo"
   },
   "streak_tracks": [
@@ -266,10 +266,58 @@
       "album_name": "MOTOMAMI",
       "album_art": "https://i.scdn.co/image/ab67616d0000b273ac8367a27c0eb7195dc3a58d",
       "spotify_url": "https://open.spotify.com/track/5tmrMIajDQRBcJQPaoAGdk"
+    },
+    {
+      "played_at": "2026-12-01T11:17:06.003Z",
+      "track_name": "CHICKEN TERIYAKI",
+      "album_name": "MOTOMAMI",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b273ac8367a27c0eb7195dc3a58d",
+      "spotify_url": "https://open.spotify.com/track/6hH6QJ9ZAO0Z6m7PfvLoXW"
+    },
+    {
+      "played_at": "2026-12-01T11:19:49.401Z",
+      "track_name": "HENTAI",
+      "album_name": "MOTOMAMI",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b273ac8367a27c0eb7195dc3a58d",
+      "spotify_url": "https://open.spotify.com/track/4kroNlz8BTfswE4M0i3YCh"
+    },
+    {
+      "played_at": "2026-12-01T11:21:39.024Z",
+      "track_name": "BIZCOCHITO",
+      "album_name": "MOTOMAMI",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b273ac8367a27c0eb7195dc3a58d",
+      "spotify_url": "https://open.spotify.com/track/4kXxEhuatrvwrTQycA7s9B"
+    },
+    {
+      "played_at": "2026-12-01T11:25:51.629Z",
+      "track_name": "G3 N15",
+      "album_name": "MOTOMAMI",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b273ac8367a27c0eb7195dc3a58d",
+      "spotify_url": "https://open.spotify.com/track/2MismgPSA3HxJUEV2pEl25"
+    },
+    {
+      "played_at": "2026-12-01T11:26:53.678Z",
+      "track_name": "MOTOMAMI",
+      "album_name": "MOTOMAMI",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b273ac8367a27c0eb7195dc3a58d",
+      "spotify_url": "https://open.spotify.com/track/6ygEPi8EtVkUO0Xarcgs63"
+    },
+    {
+      "played_at": "2026-12-01T11:29:39.420Z",
+      "track_name": "DIABLO",
+      "album_name": "MOTOMAMI",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b273ac8367a27c0eb7195dc3a58d",
+      "spotify_url": "https://open.spotify.com/track/4QlMiL1BPCBzLfn1XbSkpg"
     }
   ],
   "last_successful_run": "2026-11-30T23:01:01.594Z",
   "tracked_timestamps": [
+    "2026-12-01T11:29:39.420Z",
+    "2026-12-01T11:26:53.678Z",
+    "2026-12-01T11:25:51.629Z",
+    "2026-12-01T11:21:39.024Z",
+    "2026-12-01T11:19:49.401Z",
+    "2026-12-01T11:17:06.003Z",
     "2026-12-01T11:15:03.456Z",
     "2026-12-01T11:12:27.059Z",
     "2026-12-01T11:09:18.436Z",
@@ -563,12 +611,6 @@
     "2026-10-06T06:22:40.536Z",
     "2026-10-06T06:18:28.519Z",
     "2026-10-06T06:15:16.126Z",
-    "2026-10-06T06:11:17.475Z",
-    "2026-10-05T21:00:06.673Z",
-    "2026-10-05T20:57:24.076Z",
-    "2026-10-05T20:54:33.558Z",
-    "2026-10-05T20:49:41.278Z",
-    "2026-10-05T20:46:44.255Z",
-    "2026-10-05T20:44:59.867Z"
+    "2026-10-06T06:11:17.475Z"
   ]
 }
