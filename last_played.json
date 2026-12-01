@@ -14,11 +14,11 @@
     "date": "2026-10-12"
   },
   "latest_track": {
-    "timestamp": "2026-12-01T11:29:39.420Z",
-    "track_name": "DIABLO",
+    "timestamp": "2026-12-01T11:42:56.230Z",
+    "track_name": "LA COMBI VERSACE",
     "album_name": "MOTOMAMI",
     "album_art": "https://i.scdn.co/image/ab67616d0000b273ac8367a27c0eb7195dc3a58d",
-    "spotify_url": "https://open.spotify.com/track/4QlMiL1BPCBzLfn1XbSkpg",
+    "spotify_url": "https://open.spotify.com/track/5gCNf9wMVrYuM2fvfgLTlF",
     "album_url": "https://open.spotify.com/album/6jbtHi5R0jMXoliU2OS0lo"
   },
   "streak_tracks": [
@@ -308,10 +308,50 @@
       "album_name": "MOTOMAMI",
       "album_art": "https://i.scdn.co/image/ab67616d0000b273ac8367a27c0eb7195dc3a58d",
       "spotify_url": "https://open.spotify.com/track/4QlMiL1BPCBzLfn1XbSkpg"
+    },
+    {
+      "played_at": "2026-12-01T11:32:15.393Z",
+      "track_name": "DELIRIO DE GRANDEZA",
+      "album_name": "MOTOMAMI",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b273ac8367a27c0eb7195dc3a58d",
+      "spotify_url": "https://open.spotify.com/track/6lKZ5I0yW3IpUFHEKJCWlx"
+    },
+    {
+      "played_at": "2026-12-01T11:34:46.498Z",
+      "track_name": "CUUUUuuuuuute",
+      "album_name": "MOTOMAMI",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b273ac8367a27c0eb7195dc3a58d",
+      "spotify_url": "https://open.spotify.com/track/3BQPPsoxlhuSIEPlNRHHZt"
+    },
+    {
+      "played_at": "2026-12-01T11:39:09.157Z",
+      "track_name": "COMO UN G",
+      "album_name": "MOTOMAMI",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b273ac8367a27c0eb7195dc3a58d",
+      "spotify_url": "https://open.spotify.com/track/7MDfNYdpdohHjmFsYK44KU"
+    },
+    {
+      "played_at": "2026-12-01T11:40:15.494Z",
+      "track_name": "Abcdefg",
+      "album_name": "MOTOMAMI",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b273ac8367a27c0eb7195dc3a58d",
+      "spotify_url": "https://open.spotify.com/track/1V32pCGXZMgcmXd5MUMDL1"
+    },
+    {
+      "played_at": "2026-12-01T11:42:56.230Z",
+      "track_name": "LA COMBI VERSACE",
+      "album_name": "MOTOMAMI",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b273ac8367a27c0eb7195dc3a58d",
+      "spotify_url": "https://open.spotify.com/track/5gCNf9wMVrYuM2fvfgLTlF"
     }
   ],
   "last_successful_run": "2026-11-30T23:01:01.594Z",
   "tracked_timestamps": [
+    "2026-12-01T11:42:56.230Z",
+    "2026-12-01T11:40:15.494Z",
+    "2026-12-01T11:39:09.157Z",
+    "2026-12-01T11:34:46.498Z",
+    "2026-12-01T11:32:15.393Z",
     "2026-12-01T11:29:39.420Z",
     "2026-12-01T11:26:53.678Z",
     "2026-12-01T11:25:51.629Z",
@@ -606,11 +646,6 @@
     "2026-10-06T11:28:59.866Z",
     "2026-10-06T11:25:09.647Z",
     "2026-10-06T11:22:40.255Z",
-    "2026-10-06T06:29:40.709Z",
-    "2026-10-06T06:26:25.931Z",
-    "2026-10-06T06:22:40.536Z",
-    "2026-10-06T06:18:28.519Z",
-    "2026-10-06T06:15:16.126Z",
-    "2026-10-06T06:11:17.475Z"
+    "2026-10-06T06:29:40.709Z"
   ]
 }
