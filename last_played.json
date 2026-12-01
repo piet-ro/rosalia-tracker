@@ -14,12 +14,12 @@
     "date": "2026-10-12"
   },
   "latest_track": {
-    "timestamp": "2026-12-01T10:30:04.229Z",
-    "track_name": "Yo x Ti, Tu x Mi",
-    "album_name": "Yo x Ti, Tu x Mi",
-    "album_art": "https://i.scdn.co/image/ab67616d0000b273694844fd046ab81e5dc9a4cf",
-    "spotify_url": "https://open.spotify.com/track/7BlBVFwvbWvcwNcUarQmjk",
-    "album_url": "https://open.spotify.com/album/3844bY26oeSkqd06th4EYp"
+    "timestamp": "2026-12-01T10:43:30.874Z",
+    "track_name": "Brillo",
+    "album_name": "Vibras",
+    "album_art": "https://i.scdn.co/image/ab67616d0000b273dda2b86297d3bfb519f8b785",
+    "spotify_url": "https://open.spotify.com/track/3vgiIJW3iSQRRvgYiW86i9",
+    "album_url": "https://open.spotify.com/album/5kprdYds6oZb4iSldfflOT"
   },
   "streak_tracks": [
     {
@@ -161,10 +161,42 @@
       "album_name": "Yo x Ti, Tu x Mi",
       "album_art": "https://i.scdn.co/image/ab67616d0000b273694844fd046ab81e5dc9a4cf",
       "spotify_url": "https://open.spotify.com/track/7BlBVFwvbWvcwNcUarQmjk"
+    },
+    {
+      "played_at": "2026-12-01T10:32:32.507Z",
+      "track_name": "Aute Cuture",
+      "album_name": "Aute Cuture",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2733fb1795e55605ce553f0f898",
+      "spotify_url": "https://open.spotify.com/track/7dQFpbs34ufIEU745DVclf"
+    },
+    {
+      "played_at": "2026-12-01T10:36:55.214Z",
+      "track_name": "COMO UN G",
+      "album_name": "MOTOMAMI",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b273ac8367a27c0eb7195dc3a58d",
+      "spotify_url": "https://open.spotify.com/track/7MDfNYdpdohHjmFsYK44KU"
+    },
+    {
+      "played_at": "2026-12-01T10:40:50.775Z",
+      "track_name": "LA FAMA",
+      "album_name": "MOTOMAMI",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b273ac8367a27c0eb7195dc3a58d",
+      "spotify_url": "https://open.spotify.com/track/6Y46tOTRhkBamosyuWa6YX"
+    },
+    {
+      "played_at": "2026-12-01T10:43:30.874Z",
+      "track_name": "Brillo",
+      "album_name": "Vibras",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b273dda2b86297d3bfb519f8b785",
+      "spotify_url": "https://open.spotify.com/track/3vgiIJW3iSQRRvgYiW86i9"
     }
   ],
   "last_successful_run": "2026-11-30T23:01:01.594Z",
   "tracked_timestamps": [
+    "2026-12-01T10:43:30.874Z",
+    "2026-12-01T10:40:50.775Z",
+    "2026-12-01T10:36:55.214Z",
+    "2026-12-01T10:32:32.507Z",
     "2026-12-01T10:30:04.229Z",
     "2026-12-01T10:26:45.705Z",
     "2026-11-30T22:18:06.449Z",
@@ -460,10 +492,6 @@
     "2026-10-04T20:43:28.552Z",
     "2026-10-01T10:10:56.274Z",
     "2026-10-01T09:58:51.457Z",
-    "2026-10-01T09:55:53.877Z",
-    "2026-10-01T09:54:09.016Z",
-    "2026-10-01T09:51:48.192Z",
-    "2026-10-01T09:48:32.301Z",
-    "2026-10-01T09:45:32.895Z"
+    "2026-10-01T09:55:53.877Z"
   ]
 }
