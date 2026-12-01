@@ -10,11 +10,11 @@
     "end_date": "2026-12-01"
   },
   "peak_volume": {
-    "count": 47,
+    "count": 48,
     "date": "2026-12-01"
   },
   "latest_track": {
-    "timestamp": "2026-12-01T18:25:33.700Z",
+    "timestamp": "2026-12-01T18:32:01.652Z",
     "track_name": "CHICKEN TERIYAKI",
     "album_name": "MOTOMAMI +",
     "album_art": "https://i.scdn.co/image/ab67616d0000b2734494c44870e1de47d6461532",
@@ -476,10 +476,18 @@
       "album_name": "MOTOMAMI +",
       "album_art": "https://i.scdn.co/image/ab67616d0000b2734494c44870e1de47d6461532",
       "spotify_url": "https://open.spotify.com/track/5OzQJGSICWovSJI3OFydQ9"
+    },
+    {
+      "played_at": "2026-12-01T18:32:01.652Z",
+      "track_name": "CHICKEN TERIYAKI",
+      "album_name": "MOTOMAMI +",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2734494c44870e1de47d6461532",
+      "spotify_url": "https://open.spotify.com/track/5OzQJGSICWovSJI3OFydQ9"
     }
   ],
   "last_successful_run": "2026-11-30T23:01:01.594Z",
   "tracked_timestamps": [
+    "2026-12-01T18:32:01.652Z",
     "2026-12-01T18:25:33.700Z",
     "2026-12-01T18:24:51.446Z",
     "2026-12-01T15:02:41.285Z",
@@ -778,7 +786,6 @@
     "2026-10-12T08:34:59.689Z",
     "2026-10-12T08:32:00.287Z",
     "2026-10-12T08:27:30.071Z",
-    "2026-10-12T08:23:21.560Z",
-    "2026-10-12T08:19:17.788Z"
+    "2026-10-12T08:23:21.560Z"
   ]
 }
