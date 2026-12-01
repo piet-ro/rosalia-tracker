@@ -14,11 +14,11 @@
     "date": "2026-10-12"
   },
   "latest_track": {
-    "timestamp": "2026-12-01T14:29:03.969Z",
-    "track_name": "CANDY",
+    "timestamp": "2026-12-01T14:44:32.276Z",
+    "track_name": "BIZCOCHITO",
     "album_name": "MOTOMAMI +",
     "album_art": "https://i.scdn.co/image/ab67616d0000b2734494c44870e1de47d6461532",
-    "spotify_url": "https://open.spotify.com/track/4AIA8hN351mjpB5lXfUsJH",
+    "spotify_url": "https://open.spotify.com/track/2RGIXMgdKl2t4zLqVYwPu4",
     "album_url": "https://open.spotify.com/album/3zbiiu3JTibw0esC7eoMXr"
   },
   "streak_tracks": [
@@ -385,10 +385,50 @@
       "album_name": "MOTOMAMI +",
       "album_art": "https://i.scdn.co/image/ab67616d0000b2734494c44870e1de47d6461532",
       "spotify_url": "https://open.spotify.com/track/4AIA8hN351mjpB5lXfUsJH"
+    },
+    {
+      "played_at": "2026-12-01T14:32:03.340Z",
+      "track_name": "Berghain",
+      "album_name": "Berghain",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b27308256748d3e6c3ed016cab16",
+      "spotify_url": "https://open.spotify.com/track/6V4ntlX6608rd3Ec5SpVhj"
+    },
+    {
+      "played_at": "2026-12-01T14:35:49.254Z",
+      "track_name": "Memória",
+      "album_name": "LUX",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b27393ee2e2f2dfb7de9befcc164",
+      "spotify_url": "https://open.spotify.com/track/4ukpy7Q6QmrB7ttNMSAcG2"
+    },
+    {
+      "played_at": "2026-12-01T14:40:01.877Z",
+      "track_name": "G3 N15",
+      "album_name": "MOTOMAMI +",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2734494c44870e1de47d6461532",
+      "spotify_url": "https://open.spotify.com/track/7EJcb4e5T2vDsaPWR7yEb4"
+    },
+    {
+      "played_at": "2026-12-01T14:42:42.677Z",
+      "track_name": "LA COMBI VERSACE",
+      "album_name": "MOTOMAMI +",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2734494c44870e1de47d6461532",
+      "spotify_url": "https://open.spotify.com/track/5OcFWC7ynhXNdLgJXRmCd9"
+    },
+    {
+      "played_at": "2026-12-01T14:44:32.276Z",
+      "track_name": "BIZCOCHITO",
+      "album_name": "MOTOMAMI +",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2734494c44870e1de47d6461532",
+      "spotify_url": "https://open.spotify.com/track/2RGIXMgdKl2t4zLqVYwPu4"
     }
   ],
   "last_successful_run": "2026-11-30T23:01:01.594Z",
   "tracked_timestamps": [
+    "2026-12-01T14:44:32.276Z",
+    "2026-12-01T14:42:42.677Z",
+    "2026-12-01T14:40:01.877Z",
+    "2026-12-01T14:35:49.254Z",
+    "2026-12-01T14:32:03.340Z",
     "2026-12-01T14:29:03.969Z",
     "2026-12-01T14:25:49.962Z",
     "2026-12-01T14:21:46.264Z",
@@ -683,11 +723,6 @@
     "2026-10-07T07:53:52.725Z",
     "2026-10-07T07:50:02.509Z",
     "2026-10-07T07:46:44.038Z",
-    "2026-10-06T20:34:33.743Z",
-    "2026-10-06T20:31:42.721Z",
-    "2026-10-06T20:29:05.448Z",
-    "2026-10-06T20:25:43.264Z",
-    "2026-10-06T20:24:41.339Z",
-    "2026-10-06T20:21:38.174Z"
+    "2026-10-06T20:34:33.743Z"
   ]
 }
