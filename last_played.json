@@ -1,25 +1,25 @@
 {
-  "current_streak": 4,
+  "current_streak": 5,
   "active_streak": {
     "start_date": "2026-11-28",
-    "end_date": "2026-12-01"
+    "end_date": "2026-12-02"
   },
   "longest_streak": {
-    "count": 4,
+    "count": 5,
     "start_date": "2026-11-28",
-    "end_date": "2026-12-01"
+    "end_date": "2026-12-02"
   },
   "peak_volume": {
     "count": 48,
     "date": "2026-12-01"
   },
   "latest_track": {
-    "timestamp": "2026-12-01T18:32:01.652Z",
-    "track_name": "CHICKEN TERIYAKI",
-    "album_name": "MOTOMAMI +",
-    "album_art": "https://i.scdn.co/image/ab67616d0000b2734494c44870e1de47d6461532",
-    "spotify_url": "https://open.spotify.com/track/5OzQJGSICWovSJI3OFydQ9",
-    "album_url": "https://open.spotify.com/album/3zbiiu3JTibw0esC7eoMXr"
+    "timestamp": "2026-12-02T14:34:31.856Z",
+    "track_name": "SAOKO",
+    "album_name": "MOTOMAMI",
+    "album_art": "https://i.scdn.co/image/ab67616d0000b273ac8367a27c0eb7195dc3a58d",
+    "spotify_url": "https://open.spotify.com/track/2FYGZDfsAnNsrm1gVbyKnG",
+    "album_url": "https://open.spotify.com/album/6jbtHi5R0jMXoliU2OS0lo"
   },
   "streak_tracks": [
     {
@@ -483,10 +483,18 @@
       "album_name": "MOTOMAMI +",
       "album_art": "https://i.scdn.co/image/ab67616d0000b2734494c44870e1de47d6461532",
       "spotify_url": "https://open.spotify.com/track/5OzQJGSICWovSJI3OFydQ9"
+    },
+    {
+      "played_at": "2026-12-02T14:34:31.856Z",
+      "track_name": "SAOKO",
+      "album_name": "MOTOMAMI",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b273ac8367a27c0eb7195dc3a58d",
+      "spotify_url": "https://open.spotify.com/track/2FYGZDfsAnNsrm1gVbyKnG"
     }
   ],
   "last_successful_run": "2026-12-01T23:00:53.832Z",
   "tracked_timestamps": [
+    "2026-12-02T14:34:31.856Z",
     "2026-12-01T18:32:01.652Z",
     "2026-12-01T18:25:33.700Z",
     "2026-12-01T18:24:51.446Z",
@@ -785,7 +793,6 @@
     "2026-10-12T08:38:15.812Z",
     "2026-10-12T08:34:59.689Z",
     "2026-10-12T08:32:00.287Z",
-    "2026-10-12T08:27:30.071Z",
-    "2026-10-12T08:23:21.560Z"
+    "2026-10-12T08:27:30.071Z"
   ]
 }
