@@ -14,12 +14,12 @@
     "date": "2026-12-01"
   },
   "latest_track": {
-    "timestamp": "2026-12-02T14:34:31.856Z",
-    "track_name": "SAOKO",
-    "album_name": "MOTOMAMI",
-    "album_art": "https://i.scdn.co/image/ab67616d0000b273ac8367a27c0eb7195dc3a58d",
-    "spotify_url": "https://open.spotify.com/track/2FYGZDfsAnNsrm1gVbyKnG",
-    "album_url": "https://open.spotify.com/album/6jbtHi5R0jMXoliU2OS0lo"
+    "timestamp": "2026-12-02T18:56:06.900Z",
+    "track_name": "Focu 'Ranni",
+    "album_name": "LUX (Complete Works)",
+    "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
+    "spotify_url": "https://open.spotify.com/track/3aIGNjFJPjrGpe24OFMSUH",
+    "album_url": "https://open.spotify.com/album/3goLwu2fkSSmghikOcVufU"
   },
   "streak_tracks": [
     {
@@ -490,10 +490,18 @@
       "album_name": "MOTOMAMI",
       "album_art": "https://i.scdn.co/image/ab67616d0000b273ac8367a27c0eb7195dc3a58d",
       "spotify_url": "https://open.spotify.com/track/2FYGZDfsAnNsrm1gVbyKnG"
+    },
+    {
+      "played_at": "2026-12-02T18:56:06.900Z",
+      "track_name": "Focu 'Ranni",
+      "album_name": "LUX (Complete Works)",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
+      "spotify_url": "https://open.spotify.com/track/3aIGNjFJPjrGpe24OFMSUH"
     }
   ],
   "last_successful_run": "2026-12-01T23:00:53.832Z",
   "tracked_timestamps": [
+    "2026-12-02T18:56:06.900Z",
     "2026-12-02T14:34:31.856Z",
     "2026-12-01T18:32:01.652Z",
     "2026-12-01T18:25:33.700Z",
@@ -792,7 +800,6 @@
     "2026-10-12T08:40:36.509Z",
     "2026-10-12T08:38:15.812Z",
     "2026-10-12T08:34:59.689Z",
-    "2026-10-12T08:32:00.287Z",
-    "2026-10-12T08:27:30.071Z"
+    "2026-10-12T08:32:00.287Z"
   ]
 }
