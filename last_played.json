@@ -1,24 +1,24 @@
 {
-  "current_streak": 5,
+  "current_streak": 6,
   "active_streak": {
     "start_date": "2026-11-28",
-    "end_date": "2026-12-02"
+    "end_date": "2026-12-03"
   },
   "longest_streak": {
-    "count": 5,
+    "count": 6,
     "start_date": "2026-11-28",
-    "end_date": "2026-12-02"
+    "end_date": "2026-12-03"
   },
   "peak_volume": {
     "count": 48,
     "date": "2026-12-01"
   },
   "latest_track": {
-    "timestamp": "2026-12-02T18:56:06.900Z",
-    "track_name": "Focu 'Ranni",
+    "timestamp": "2026-12-03T14:48:40.200Z",
+    "track_name": "Sexo, Violencia y Llantas",
     "album_name": "LUX (Complete Works)",
     "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
-    "spotify_url": "https://open.spotify.com/track/3aIGNjFJPjrGpe24OFMSUH",
+    "spotify_url": "https://open.spotify.com/track/3tkwOzZXgstU1DdH4gpaw1",
     "album_url": "https://open.spotify.com/album/3goLwu2fkSSmghikOcVufU"
   },
   "streak_tracks": [
@@ -497,10 +497,18 @@
       "album_name": "LUX (Complete Works)",
       "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
       "spotify_url": "https://open.spotify.com/track/3aIGNjFJPjrGpe24OFMSUH"
+    },
+    {
+      "played_at": "2026-12-03T14:48:40.200Z",
+      "track_name": "Sexo, Violencia y Llantas",
+      "album_name": "LUX (Complete Works)",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
+      "spotify_url": "https://open.spotify.com/track/3tkwOzZXgstU1DdH4gpaw1"
     }
   ],
   "last_successful_run": "2026-12-02T23:00:53.098Z",
   "tracked_timestamps": [
+    "2026-12-03T14:48:40.200Z",
     "2026-12-02T18:56:06.900Z",
     "2026-12-02T14:34:31.856Z",
     "2026-12-01T18:32:01.652Z",
@@ -799,7 +807,6 @@
     "2026-10-12T08:42:21.612Z",
     "2026-10-12T08:40:36.509Z",
     "2026-10-12T08:38:15.812Z",
-    "2026-10-12T08:34:59.689Z",
-    "2026-10-12T08:32:00.287Z"
+    "2026-10-12T08:34:59.689Z"
   ]
 }
