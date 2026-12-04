@@ -76,8 +76,13 @@ It also resets the streak shown to 0 if `active_streak` ended more than a day ag
 ### `peel-stack.js` — the cover stack
 During an active streak the cover becomes a pile of every cover played in the streak (`streak_tracks`). Tapping it peels the covers off one by one and throws them like confetti. Each cover is a thin 3D card that can bend, and covers in the air collide as solid boxes. On first load it plays once by itself, then the pile builds back up. All motion settings live in `DEFAULTS` at the top of the file. When you change the file, bump `PEEL_STACK_VERSION` in `index.html` so browsers fetch the new copy instead of a cached one.
 
-### `test/` — test mode
-`/test` opens the site with `?test`, which keeps the real content but pretends a 3-day streak is on and that the last 14 plays all used the latest cover, so the cover stack can be tried. A yellow "Test data" badge marks it.
+### `test/` — the WebGL version, for iterating without touching the live page
+`/test` is a copy of the site on the same data, drawing the cover stack with `test/peel-gl.js`: the same
+physics and timing as `peel-stack.js`, but drawn on one WebGL canvas (each cover a smooth bending mesh with
+per-pixel light) instead of hundreds of 3D-transformed elements. A small label in the corner shows which
+renderer is running and the frame rate. If WebGL or CORS cover images are not available it falls back to
+the live CSS engine. `/test?fake` pretends a 3-day streak is on, with 14 copies of the latest cover.
+The live page still has its own fake mode at `/?test`.
 
 ### `favicon.png`
 The browser tab icon.
