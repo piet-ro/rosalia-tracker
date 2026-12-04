@@ -82,7 +82,6 @@ physics and timing as `peel-stack.js`, but drawn on one WebGL canvas (each cover
 per-pixel light) instead of hundreds of 3D-transformed elements. A small label in the corner shows which
 renderer is running and the frame rate. If WebGL or CORS cover images are not available it falls back to
 the live CSS engine. `/test?fake` pretends a 3-day streak is on, with 14 copies of the latest cover.
-The live page still has its own fake mode at `/?test`.
 
 ### `favicon.png`
 The browser tab icon.
