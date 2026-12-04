@@ -103,13 +103,6 @@
     #peel-stage.ready { opacity: 1; }
     body.modal-open #peel-stage { display: none; }
 
-    body.modal-open .test-badge { display: none; }
-    .test-badge {
-      position: fixed; bottom: calc(10px + env(safe-area-inset-bottom, 0px)); left: 50%; transform: translateX(-50%);
-      z-index: 300; background: #ffd400; color: #000; font-size: 0.72rem; font-weight: 800;
-      letter-spacing: 1px; text-transform: uppercase; padding: 4px 10px; border-radius: 20px;
-    }
-
     .main-headline {
       font-size: 2.1rem; font-weight: 800; line-height: 1.25;
       margin-bottom: 1.5rem; letter-spacing: -0.5px;
@@ -305,7 +298,6 @@
 
   <div id="bg-blur" class="bg-blur"></div>
   <div id="peel-stage"></div>
-  <div id="test-badge" class="test-badge" hidden>Test data</div>
 
   <div id="loader" class="loader-container">
     <div class="dots-loader"><div></div><div></div><div></div></div>
@@ -390,8 +382,6 @@
     let coreData = {};
     let currentMode = 'binary';
 
-    // /test (or ?test) fakes an active streak whose last 14 plays all used the latest cover
-    const TEST_MODE = new URLSearchParams(location.search).has('test');
     let peelStack = null, peelStackLoading = false;
     // bump with every change to peel-stack.js, so browsers fetch the new file instead of a cached one
     const PEEL_STACK_VERSION = '20';
@@ -446,7 +436,6 @@
 
         coreData = await coreRes.json();
         historyData = await historyRes.json();
-        if (TEST_MODE) applyTestData();
         // fetch the animation while the page is still fading in
         if (coreData.current_streak > 0 && (coreData.streak_tracks || []).length > 1) loadPeelStack();
 
@@ -455,23 +444,6 @@
       } catch (err) {
         console.error("Data load error", err);
       }
-    }
-
-    function applyTestData() {
-      const today = new Date();
-      const days = [0, 1, 2].map(i => {
-        const d = new Date(today);
-        d.setDate(today.getDate() - i);
-        return formatDateKey(d.getFullYear(), d.getMonth(), d.getDate());
-      });
-      days.forEach(day => { historyData[day] = historyData[day] || 5; });
-      coreData.current_streak = days.length;
-      coreData.active_streak = { start_date: days[days.length - 1], end_date: days[0] };
-      coreData.last_successful_run = new Date().toISOString();
-      if (coreData.latest_track) {
-        coreData.streak_tracks = Array.from({ length: 14 }, () => ({ ...coreData.latest_track }));
-      }
-      document.getElementById('test-badge').hidden = false;
     }
 
     // Swap the cover for a tappable stack of every cover played during the active streak
