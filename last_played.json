@@ -14,12 +14,12 @@
     "date": "2026-12-01"
   },
   "latest_track": {
-    "timestamp": "2026-12-04T10:28:27.500Z",
-    "track_name": "Reliquia",
-    "album_name": "LUX (Complete Works)",
-    "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
-    "spotify_url": "https://open.spotify.com/track/7s2fbTm6mudP1SZDZR8vci",
-    "album_url": "https://open.spotify.com/album/3goLwu2fkSSmghikOcVufU"
+    "timestamp": "2026-12-04T12:44:10.110Z",
+    "track_name": "CHICKEN TERIYAKI",
+    "album_name": "MOTOMAMI",
+    "album_art": "https://i.scdn.co/image/ab67616d0000b273ac8367a27c0eb7195dc3a58d",
+    "spotify_url": "https://open.spotify.com/track/6hH6QJ9ZAO0Z6m7PfvLoXW",
+    "album_url": "https://open.spotify.com/album/6jbtHi5R0jMXoliU2OS0lo"
   },
   "streak_tracks": [
     {
@@ -511,10 +511,50 @@
       "album_name": "LUX (Complete Works)",
       "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
       "spotify_url": "https://open.spotify.com/track/7s2fbTm6mudP1SZDZR8vci"
+    },
+    {
+      "played_at": "2026-12-04T12:33:10.357Z",
+      "track_name": "SAOKO",
+      "album_name": "MOTOMAMI",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b273ac8367a27c0eb7195dc3a58d",
+      "spotify_url": "https://open.spotify.com/track/2FYGZDfsAnNsrm1gVbyKnG"
+    },
+    {
+      "played_at": "2026-12-04T12:36:23.884Z",
+      "track_name": "CANDY",
+      "album_name": "MOTOMAMI",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b273ac8367a27c0eb7195dc3a58d",
+      "spotify_url": "https://open.spotify.com/track/70AYiGbc4mWZGEqiipBBDb"
+    },
+    {
+      "played_at": "2026-12-04T12:39:31.985Z",
+      "track_name": "LA FAMA",
+      "album_name": "MOTOMAMI",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b273ac8367a27c0eb7195dc3a58d",
+      "spotify_url": "https://open.spotify.com/track/6Y46tOTRhkBamosyuWa6YX"
+    },
+    {
+      "played_at": "2026-12-04T12:42:07.851Z",
+      "track_name": "BULERÍAS",
+      "album_name": "MOTOMAMI",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b273ac8367a27c0eb7195dc3a58d",
+      "spotify_url": "https://open.spotify.com/track/5tmrMIajDQRBcJQPaoAGdk"
+    },
+    {
+      "played_at": "2026-12-04T12:44:10.110Z",
+      "track_name": "CHICKEN TERIYAKI",
+      "album_name": "MOTOMAMI",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b273ac8367a27c0eb7195dc3a58d",
+      "spotify_url": "https://open.spotify.com/track/6hH6QJ9ZAO0Z6m7PfvLoXW"
     }
   ],
   "last_successful_run": "2026-12-03T23:01:03.548Z",
   "tracked_timestamps": [
+    "2026-12-04T12:44:10.110Z",
+    "2026-12-04T12:42:07.851Z",
+    "2026-12-04T12:39:31.985Z",
+    "2026-12-04T12:36:23.884Z",
+    "2026-12-04T12:33:10.357Z",
     "2026-12-04T10:28:27.500Z",
     "2026-12-03T14:48:40.200Z",
     "2026-12-02T18:56:06.900Z",
@@ -809,11 +849,6 @@
     "2026-10-12T09:02:16.835Z",
     "2026-10-12T08:59:03.927Z",
     "2026-10-12T08:55:12.146Z",
-    "2026-10-12T08:52:29.136Z",
-    "2026-10-12T08:49:38.232Z",
-    "2026-10-12T08:45:19.154Z",
-    "2026-10-12T08:42:21.612Z",
-    "2026-10-12T08:40:36.509Z",
-    "2026-10-12T08:38:15.812Z"
+    "2026-10-12T08:52:29.136Z"
   ]
 }
