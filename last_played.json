@@ -1,9 +1,6 @@
 {
-  "current_streak": 1,
-  "active_streak": {
-    "start_date": "2026-12-08",
-    "end_date": "2026-12-08"
-  },
+  "current_streak": 0,
+  "active_streak": null,
   "longest_streak": {
     "count": 7,
     "start_date": "2026-11-28",
@@ -21,16 +18,8 @@
     "spotify_url": "https://open.spotify.com/track/4kroNlz8BTfswE4M0i3YCh",
     "album_url": "https://open.spotify.com/album/6jbtHi5R0jMXoliU2OS0lo"
   },
-  "streak_tracks": [
-    {
-      "played_at": "2026-12-08T06:14:46.486Z",
-      "track_name": "HENTAI",
-      "album_name": "MOTOMAMI",
-      "album_art": "https://i.scdn.co/image/ab67616d0000b273ac8367a27c0eb7195dc3a58d",
-      "spotify_url": "https://open.spotify.com/track/4kroNlz8BTfswE4M0i3YCh"
-    }
-  ],
-  "last_successful_run": "2026-12-08T23:00:56.210Z",
+  "streak_tracks": [],
+  "last_successful_run": "2026-12-09T23:00:54.775Z",
   "tracked_timestamps": [
     "2026-12-08T06:14:46.486Z",
     "2026-12-04T15:05:31.187Z",
