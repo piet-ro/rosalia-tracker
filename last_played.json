@@ -14,11 +14,11 @@
     "date": "2026-12-01"
   },
   "latest_track": {
-    "timestamp": "2026-12-11T14:28:51.840Z",
-    "track_name": "Porcelana",
+    "timestamp": "2026-12-11T14:36:20.437Z",
+    "track_name": "Berghain",
     "album_name": "LUX (Complete Works)",
     "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
-    "spotify_url": "https://open.spotify.com/track/0LdgA1zbSnRgM29DxxYcu8",
+    "spotify_url": "https://open.spotify.com/track/6ZBJc582Szb5UGV3VDgrkh",
     "album_url": "https://open.spotify.com/album/3goLwu2fkSSmghikOcVufU"
   },
   "streak_tracks": [
@@ -49,10 +49,26 @@
       "album_name": "LUX (Complete Works)",
       "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
       "spotify_url": "https://open.spotify.com/track/0LdgA1zbSnRgM29DxxYcu8"
+    },
+    {
+      "played_at": "2026-12-11T14:33:21.539Z",
+      "track_name": "Mio Cristo Piange Diamanti",
+      "album_name": "LUX (Complete Works)",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
+      "spotify_url": "https://open.spotify.com/track/0zJxp7ndkNCwE2zjfmnnBZ"
+    },
+    {
+      "played_at": "2026-12-11T14:36:20.437Z",
+      "track_name": "Berghain",
+      "album_name": "LUX (Complete Works)",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
+      "spotify_url": "https://open.spotify.com/track/6ZBJc582Szb5UGV3VDgrkh"
     }
   ],
   "last_successful_run": "2026-12-10T23:00:51.038Z",
   "tracked_timestamps": [
+    "2026-12-11T14:36:20.437Z",
+    "2026-12-11T14:33:21.539Z",
     "2026-12-11T14:28:51.840Z",
     "2026-12-11T14:24:43.747Z",
     "2026-12-11T14:13:18.946Z",
@@ -350,8 +366,6 @@
     "2026-10-12T09:36:21.168Z",
     "2026-10-12T09:31:51.035Z",
     "2026-10-12T09:27:42.569Z",
-    "2026-10-12T09:23:38.725Z",
-    "2026-10-12T09:19:48.029Z",
-    "2026-10-12T09:13:30.320Z"
+    "2026-10-12T09:23:38.725Z"
   ]
 }
