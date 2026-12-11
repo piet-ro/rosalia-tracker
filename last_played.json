@@ -1,6 +1,9 @@
 {
-  "current_streak": 0,
-  "active_streak": null,
+  "current_streak": 1,
+  "active_streak": {
+    "start_date": "2026-12-11",
+    "end_date": "2026-12-11"
+  },
   "longest_streak": {
     "count": 7,
     "start_date": "2026-11-28",
@@ -11,16 +14,33 @@
     "date": "2026-12-01"
   },
   "latest_track": {
-    "timestamp": "2026-12-08T06:14:46.486Z",
-    "track_name": "HENTAI",
-    "album_name": "MOTOMAMI",
-    "album_art": "https://i.scdn.co/image/ab67616d0000b273ac8367a27c0eb7195dc3a58d",
-    "spotify_url": "https://open.spotify.com/track/4kroNlz8BTfswE4M0i3YCh",
-    "album_url": "https://open.spotify.com/album/6jbtHi5R0jMXoliU2OS0lo"
+    "timestamp": "2026-12-11T14:13:18.946Z",
+    "track_name": "Reliquia",
+    "album_name": "LUX (Complete Works)",
+    "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
+    "spotify_url": "https://open.spotify.com/track/7s2fbTm6mudP1SZDZR8vci",
+    "album_url": "https://open.spotify.com/album/3goLwu2fkSSmghikOcVufU"
   },
-  "streak_tracks": [],
+  "streak_tracks": [
+    {
+      "played_at": "2026-12-11T14:05:36.782Z",
+      "track_name": "Sexo, Violencia y Llantas",
+      "album_name": "LUX (Complete Works)",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
+      "spotify_url": "https://open.spotify.com/track/3tkwOzZXgstU1DdH4gpaw1"
+    },
+    {
+      "played_at": "2026-12-11T14:13:18.946Z",
+      "track_name": "Reliquia",
+      "album_name": "LUX (Complete Works)",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
+      "spotify_url": "https://open.spotify.com/track/7s2fbTm6mudP1SZDZR8vci"
+    }
+  ],
   "last_successful_run": "2026-12-10T23:00:51.038Z",
   "tracked_timestamps": [
+    "2026-12-11T14:13:18.946Z",
+    "2026-12-11T14:05:36.782Z",
     "2026-12-08T06:14:46.486Z",
     "2026-12-04T15:05:31.187Z",
     "2026-12-04T12:44:10.110Z",
@@ -318,8 +338,6 @@
     "2026-10-12T09:19:48.029Z",
     "2026-10-12T09:13:30.320Z",
     "2026-10-12T09:10:14.997Z",
-    "2026-10-12T09:06:29.307Z",
-    "2026-10-12T09:02:16.835Z",
-    "2026-10-12T08:59:03.927Z"
+    "2026-10-12T09:06:29.307Z"
   ]
 }
