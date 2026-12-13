@@ -14,11 +14,11 @@
     "date": "2026-12-01"
   },
   "latest_track": {
-    "timestamp": "2026-12-13T12:42:32.037Z",
-    "track_name": "La Rumba Del Perdón",
+    "timestamp": "2026-12-13T12:48:55.685Z",
+    "track_name": "Magnolias",
     "album_name": "LUX (Complete Works)",
     "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
-    "spotify_url": "https://open.spotify.com/track/3MTrgQB5BtBzbW7pUCHnUo",
+    "spotify_url": "https://open.spotify.com/track/4cSEOMb21q2S2ypucBvQT0",
     "album_url": "https://open.spotify.com/album/3goLwu2fkSSmghikOcVufU"
   },
   "streak_tracks": [
@@ -98,10 +98,26 @@
       "album_name": "LUX (Complete Works)",
       "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
       "spotify_url": "https://open.spotify.com/track/3MTrgQB5BtBzbW7pUCHnUo"
+    },
+    {
+      "played_at": "2026-12-13T12:46:17.438Z",
+      "track_name": "Memória",
+      "album_name": "LUX (Complete Works)",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
+      "spotify_url": "https://open.spotify.com/track/6EeJk2HeGzKA24NDVYokaJ"
+    },
+    {
+      "played_at": "2026-12-13T12:48:55.685Z",
+      "track_name": "Magnolias",
+      "album_name": "LUX (Complete Works)",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
+      "spotify_url": "https://open.spotify.com/track/4cSEOMb21q2S2ypucBvQT0"
     }
   ],
   "last_successful_run": "2026-12-12T23:00:52.623Z",
   "tracked_timestamps": [
+    "2026-12-13T12:48:55.685Z",
+    "2026-12-13T12:46:17.438Z",
     "2026-12-13T12:42:32.037Z",
     "2026-12-13T12:38:19.996Z",
     "2026-12-13T12:35:07.637Z",
@@ -399,8 +415,6 @@
     "2026-10-12T18:45:47.332Z",
     "2026-10-12T18:41:28.654Z",
     "2026-10-12T18:38:31.570Z",
-    "2026-10-12T18:36:47.170Z",
-    "2026-10-12T10:09:03.627Z",
-    "2026-10-12T09:59:32.862Z"
+    "2026-10-12T18:36:47.170Z"
   ]
 }
