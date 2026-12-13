@@ -14,11 +14,11 @@
     "date": "2026-12-01"
   },
   "latest_track": {
-    "timestamp": "2026-12-13T22:06:46.403Z",
-    "track_name": "La Perla",
+    "timestamp": "2026-12-13T22:18:59.999Z",
+    "track_name": "Magnolias",
     "album_name": "LUX (Complete Works)",
     "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
-    "spotify_url": "https://open.spotify.com/track/3Vgk7dv0fpyHlyeTZatE31",
+    "spotify_url": "https://open.spotify.com/track/4cSEOMb21q2S2ypucBvQT0",
     "album_url": "https://open.spotify.com/album/3goLwu2fkSSmghikOcVufU"
   },
   "streak_tracks": [
@@ -168,10 +168,26 @@
       "album_name": "LUX (Complete Works)",
       "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
       "spotify_url": "https://open.spotify.com/track/3Vgk7dv0fpyHlyeTZatE31"
+    },
+    {
+      "played_at": "2026-12-13T22:15:45.203Z",
+      "track_name": "Memória",
+      "album_name": "LUX (Complete Works)",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
+      "spotify_url": "https://open.spotify.com/track/6EeJk2HeGzKA24NDVYokaJ"
+    },
+    {
+      "played_at": "2026-12-13T22:18:59.999Z",
+      "track_name": "Magnolias",
+      "album_name": "LUX (Complete Works)",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
+      "spotify_url": "https://open.spotify.com/track/4cSEOMb21q2S2ypucBvQT0"
     }
   ],
   "last_successful_run": "2026-12-12T23:00:52.623Z",
   "tracked_timestamps": [
+    "2026-12-13T22:18:59.999Z",
+    "2026-12-13T22:15:45.203Z",
     "2026-12-13T22:06:46.403Z",
     "2026-12-13T22:03:30.805Z",
     "2026-12-13T22:00:31.950Z",
@@ -469,8 +485,6 @@
     "2026-10-14T07:24:30.494Z",
     "2026-10-12T21:16:11.067Z",
     "2026-10-12T21:11:43.430Z",
-    "2026-10-12T21:09:01.142Z",
-    "2026-10-12T21:04:30.697Z",
-    "2026-10-12T21:00:31.505Z"
+    "2026-10-12T21:09:01.142Z"
   ]
 }
