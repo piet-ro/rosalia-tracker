@@ -14,11 +14,11 @@
     "date": "2026-12-01"
   },
   "latest_track": {
-    "timestamp": "2026-12-13T12:48:55.685Z",
-    "track_name": "Magnolias",
+    "timestamp": "2026-12-13T21:44:00.615Z",
+    "track_name": "Sexo, Violencia y Llantas",
     "album_name": "LUX (Complete Works)",
     "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
-    "spotify_url": "https://open.spotify.com/track/4cSEOMb21q2S2ypucBvQT0",
+    "spotify_url": "https://open.spotify.com/track/3tkwOzZXgstU1DdH4gpaw1",
     "album_url": "https://open.spotify.com/album/3goLwu2fkSSmghikOcVufU"
   },
   "streak_tracks": [
@@ -112,10 +112,26 @@
       "album_name": "LUX (Complete Works)",
       "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
       "spotify_url": "https://open.spotify.com/track/4cSEOMb21q2S2ypucBvQT0"
+    },
+    {
+      "played_at": "2026-12-13T21:40:20.786Z",
+      "track_name": "Magnolias",
+      "album_name": "LUX (Complete Works)",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
+      "spotify_url": "https://open.spotify.com/track/4cSEOMb21q2S2ypucBvQT0"
+    },
+    {
+      "played_at": "2026-12-13T21:44:00.615Z",
+      "track_name": "Sexo, Violencia y Llantas",
+      "album_name": "LUX (Complete Works)",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
+      "spotify_url": "https://open.spotify.com/track/3tkwOzZXgstU1DdH4gpaw1"
     }
   ],
   "last_successful_run": "2026-12-12T23:00:52.623Z",
   "tracked_timestamps": [
+    "2026-12-13T21:44:00.615Z",
+    "2026-12-13T21:40:20.786Z",
     "2026-12-13T12:48:55.685Z",
     "2026-12-13T12:46:17.438Z",
     "2026-12-13T12:42:32.037Z",
@@ -413,8 +429,6 @@
     "2026-10-12T18:51:20.371Z",
     "2026-10-12T18:48:37.857Z",
     "2026-10-12T18:45:47.332Z",
-    "2026-10-12T18:41:28.654Z",
-    "2026-10-12T18:38:31.570Z",
-    "2026-10-12T18:36:47.170Z"
+    "2026-10-12T18:41:28.654Z"
   ]
 }
