@@ -14,11 +14,11 @@
     "date": "2026-12-01"
   },
   "latest_track": {
-    "timestamp": "2026-12-13T12:15:28.988Z",
-    "track_name": "De Madrugá",
+    "timestamp": "2026-12-13T12:28:33.796Z",
+    "track_name": "Focu 'Ranni",
     "album_name": "LUX (Complete Works)",
     "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
-    "spotify_url": "https://open.spotify.com/track/6F52Ls9K7a6vNNi0lip9Gm",
+    "spotify_url": "https://open.spotify.com/track/3aIGNjFJPjrGpe24OFMSUH",
     "album_url": "https://open.spotify.com/album/3goLwu2fkSSmghikOcVufU"
   },
   "streak_tracks": [
@@ -49,10 +49,34 @@
       "album_name": "LUX (Complete Works)",
       "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
       "spotify_url": "https://open.spotify.com/track/6F52Ls9K7a6vNNi0lip9Gm"
+    },
+    {
+      "played_at": "2026-12-13T12:18:26.089Z",
+      "track_name": "Dios Es Un Stalker (versión Francotiradora)",
+      "album_name": "LUX (Complete Works)",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
+      "spotify_url": "https://open.spotify.com/track/55VfayiDkGUTyFE5M3mUFO"
+    },
+    {
+      "played_at": "2026-12-13T12:22:44.700Z",
+      "track_name": "La Yugular",
+      "album_name": "LUX (Complete Works)",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
+      "spotify_url": "https://open.spotify.com/track/08g7n12xuTaZwcwr7dgWLR"
+    },
+    {
+      "played_at": "2026-12-13T12:28:33.796Z",
+      "track_name": "Focu 'Ranni",
+      "album_name": "LUX (Complete Works)",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
+      "spotify_url": "https://open.spotify.com/track/3aIGNjFJPjrGpe24OFMSUH"
     }
   ],
   "last_successful_run": "2026-12-12T23:00:52.623Z",
   "tracked_timestamps": [
+    "2026-12-13T12:28:33.796Z",
+    "2026-12-13T12:22:44.700Z",
+    "2026-12-13T12:18:26.089Z",
     "2026-12-13T12:15:28.988Z",
     "2026-12-13T12:13:44.590Z",
     "2026-12-13T12:11:24.191Z",
@@ -349,9 +373,6 @@
     "2026-10-12T09:56:49.903Z",
     "2026-10-12T09:53:58.982Z",
     "2026-10-12T09:49:39.954Z",
-    "2026-10-12T09:46:42.228Z",
-    "2026-10-12T09:44:57.382Z",
-    "2026-10-12T09:42:36.516Z",
-    "2026-10-12T09:39:20.582Z"
+    "2026-10-12T09:46:42.228Z"
   ]
 }
