@@ -14,11 +14,11 @@
     "date": "2026-12-01"
   },
   "latest_track": {
-    "timestamp": "2026-12-15T07:45:39.619Z",
-    "track_name": "Berghain",
+    "timestamp": "2026-12-15T08:00:15.538Z",
+    "track_name": "La Yugular",
     "album_name": "LUX (Complete Works)",
     "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
-    "spotify_url": "https://open.spotify.com/track/6ZBJc582Szb5UGV3VDgrkh",
+    "spotify_url": "https://open.spotify.com/track/08g7n12xuTaZwcwr7dgWLR",
     "album_url": "https://open.spotify.com/album/3goLwu2fkSSmghikOcVufU"
   },
   "streak_tracks": [
@@ -63,10 +63,50 @@
       "album_name": "LUX (Complete Works)",
       "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
       "spotify_url": "https://open.spotify.com/track/6ZBJc582Szb5UGV3VDgrkh"
+    },
+    {
+      "played_at": "2026-12-15T07:48:55.100Z",
+      "track_name": "La Perla",
+      "album_name": "LUX (Complete Works)",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
+      "spotify_url": "https://open.spotify.com/track/3Vgk7dv0fpyHlyeTZatE31"
+    },
+    {
+      "played_at": "2026-12-15T07:51:15.499Z",
+      "track_name": "Mundo Nuevo",
+      "album_name": "LUX (Complete Works)",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
+      "spotify_url": "https://open.spotify.com/track/1uRF6PMGde0D7uB73bni1d"
+    },
+    {
+      "played_at": "2026-12-15T07:52:59.858Z",
+      "track_name": "De Madrugá",
+      "album_name": "LUX (Complete Works)",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
+      "spotify_url": "https://open.spotify.com/track/6F52Ls9K7a6vNNi0lip9Gm"
+    },
+    {
+      "played_at": "2026-12-15T07:55:56.899Z",
+      "track_name": "Dios Es Un Stalker (versión Francotiradora)",
+      "album_name": "LUX (Complete Works)",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
+      "spotify_url": "https://open.spotify.com/track/55VfayiDkGUTyFE5M3mUFO"
+    },
+    {
+      "played_at": "2026-12-15T08:00:15.538Z",
+      "track_name": "La Yugular",
+      "album_name": "LUX (Complete Works)",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
+      "spotify_url": "https://open.spotify.com/track/08g7n12xuTaZwcwr7dgWLR"
     }
   ],
   "last_successful_run": "2026-12-14T23:00:55.496Z",
   "tracked_timestamps": [
+    "2026-12-15T08:00:15.538Z",
+    "2026-12-15T07:55:56.899Z",
+    "2026-12-15T07:52:59.858Z",
+    "2026-12-15T07:51:15.499Z",
+    "2026-12-15T07:48:55.100Z",
     "2026-12-15T07:45:39.619Z",
     "2026-12-15T07:42:40.670Z",
     "2026-12-15T07:38:11.028Z",
@@ -361,11 +401,6 @@
     "2026-10-14T20:19:14.097Z",
     "2026-10-14T20:16:18.804Z",
     "2026-10-14T18:09:13.378Z",
-    "2026-10-14T18:06:30.983Z",
-    "2026-10-14T18:02:57.971Z",
-    "2026-10-14T18:02:17.270Z",
-    "2026-10-14T17:58:49.071Z",
-    "2026-10-14T17:56:24.583Z",
-    "2026-10-14T17:53:10.783Z"
+    "2026-10-14T18:06:30.983Z"
   ]
 }
