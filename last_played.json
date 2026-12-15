@@ -1,6 +1,9 @@
 {
-  "current_streak": 0,
-  "active_streak": null,
+  "current_streak": 1,
+  "active_streak": {
+    "start_date": "2026-12-15",
+    "end_date": "2026-12-15"
+  },
   "longest_streak": {
     "count": 7,
     "start_date": "2026-11-28",
@@ -11,16 +14,33 @@
     "date": "2026-12-01"
   },
   "latest_track": {
-    "timestamp": "2026-12-13T22:18:59.999Z",
-    "track_name": "Magnolias",
+    "timestamp": "2026-12-15T07:29:59.701Z",
+    "track_name": "Reliquia",
     "album_name": "LUX (Complete Works)",
     "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
-    "spotify_url": "https://open.spotify.com/track/4cSEOMb21q2S2ypucBvQT0",
+    "spotify_url": "https://open.spotify.com/track/7s2fbTm6mudP1SZDZR8vci",
     "album_url": "https://open.spotify.com/album/3goLwu2fkSSmghikOcVufU"
   },
-  "streak_tracks": [],
+  "streak_tracks": [
+    {
+      "played_at": "2026-12-15T07:26:09.462Z",
+      "track_name": "Sexo, Violencia y Llantas",
+      "album_name": "LUX (Complete Works)",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
+      "spotify_url": "https://open.spotify.com/track/3tkwOzZXgstU1DdH4gpaw1"
+    },
+    {
+      "played_at": "2026-12-15T07:29:59.701Z",
+      "track_name": "Reliquia",
+      "album_name": "LUX (Complete Works)",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
+      "spotify_url": "https://open.spotify.com/track/7s2fbTm6mudP1SZDZR8vci"
+    }
+  ],
   "last_successful_run": "2026-12-14T23:00:55.496Z",
   "tracked_timestamps": [
+    "2026-12-15T07:29:59.701Z",
+    "2026-12-15T07:26:09.462Z",
     "2026-12-13T22:18:59.999Z",
     "2026-12-13T22:15:45.203Z",
     "2026-12-13T22:06:46.403Z",
@@ -318,8 +338,6 @@
     "2026-10-14T17:48:41.291Z",
     "2026-10-14T17:43:34.582Z",
     "2026-10-14T07:24:30.494Z",
-    "2026-10-12T21:16:11.067Z",
-    "2026-10-12T21:11:43.430Z",
-    "2026-10-12T21:09:01.142Z"
+    "2026-10-12T21:16:11.067Z"
   ]
 }
