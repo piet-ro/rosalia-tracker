@@ -14,11 +14,11 @@
     "date": "2026-12-01"
   },
   "latest_track": {
-    "timestamp": "2026-12-15T07:29:59.701Z",
-    "track_name": "Reliquia",
+    "timestamp": "2026-12-15T07:45:39.619Z",
+    "track_name": "Berghain",
     "album_name": "LUX (Complete Works)",
     "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
-    "spotify_url": "https://open.spotify.com/track/7s2fbTm6mudP1SZDZR8vci",
+    "spotify_url": "https://open.spotify.com/track/6ZBJc582Szb5UGV3VDgrkh",
     "album_url": "https://open.spotify.com/album/3goLwu2fkSSmghikOcVufU"
   },
   "streak_tracks": [
@@ -35,10 +35,42 @@
       "album_name": "LUX (Complete Works)",
       "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
       "spotify_url": "https://open.spotify.com/track/7s2fbTm6mudP1SZDZR8vci"
+    },
+    {
+      "played_at": "2026-12-15T07:34:02.915Z",
+      "track_name": "Divinize",
+      "album_name": "LUX (Complete Works)",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
+      "spotify_url": "https://open.spotify.com/track/5Doua6JQZzfRgxMW5RWJUB"
+    },
+    {
+      "played_at": "2026-12-15T07:38:11.028Z",
+      "track_name": "Porcelana",
+      "album_name": "LUX (Complete Works)",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
+      "spotify_url": "https://open.spotify.com/track/0LdgA1zbSnRgM29DxxYcu8"
+    },
+    {
+      "played_at": "2026-12-15T07:42:40.670Z",
+      "track_name": "Mio Cristo Piange Diamanti",
+      "album_name": "LUX (Complete Works)",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
+      "spotify_url": "https://open.spotify.com/track/0zJxp7ndkNCwE2zjfmnnBZ"
+    },
+    {
+      "played_at": "2026-12-15T07:45:39.619Z",
+      "track_name": "Berghain",
+      "album_name": "LUX (Complete Works)",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
+      "spotify_url": "https://open.spotify.com/track/6ZBJc582Szb5UGV3VDgrkh"
     }
   ],
   "last_successful_run": "2026-12-14T23:00:55.496Z",
   "tracked_timestamps": [
+    "2026-12-15T07:45:39.619Z",
+    "2026-12-15T07:42:40.670Z",
+    "2026-12-15T07:38:11.028Z",
+    "2026-12-15T07:34:02.915Z",
     "2026-12-15T07:29:59.701Z",
     "2026-12-15T07:26:09.462Z",
     "2026-12-13T22:18:59.999Z",
@@ -334,10 +366,6 @@
     "2026-10-14T18:02:17.270Z",
     "2026-10-14T17:58:49.071Z",
     "2026-10-14T17:56:24.583Z",
-    "2026-10-14T17:53:10.783Z",
-    "2026-10-14T17:48:41.291Z",
-    "2026-10-14T17:43:34.582Z",
-    "2026-10-14T07:24:30.494Z",
-    "2026-10-12T21:16:11.067Z"
+    "2026-10-14T17:53:10.783Z"
   ]
 }
