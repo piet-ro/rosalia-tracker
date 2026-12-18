@@ -11,16 +11,17 @@
     "date": "2026-12-01"
   },
   "latest_track": {
-    "timestamp": "2026-12-15T08:00:15.538Z",
-    "track_name": "La Yugular",
+    "timestamp": "2026-12-15T08:01:19.572Z",
+    "track_name": "Focu 'Ranni",
     "album_name": "LUX (Complete Works)",
     "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
-    "spotify_url": "https://open.spotify.com/track/08g7n12xuTaZwcwr7dgWLR",
+    "spotify_url": "https://open.spotify.com/track/3aIGNjFJPjrGpe24OFMSUH",
     "album_url": "https://open.spotify.com/album/3goLwu2fkSSmghikOcVufU"
   },
   "streak_tracks": [],
   "last_successful_run": "2026-12-17T23:00:59.718Z",
   "tracked_timestamps": [
+    "2026-12-15T08:01:19.572Z",
     "2026-12-15T08:00:15.538Z",
     "2026-12-15T07:55:56.899Z",
     "2026-12-15T07:52:59.858Z",
@@ -319,7 +320,6 @@
     "2026-10-14T20:20:48.301Z",
     "2026-10-14T20:19:14.097Z",
     "2026-10-14T20:16:18.804Z",
-    "2026-10-14T18:09:13.378Z",
-    "2026-10-14T18:06:30.983Z"
+    "2026-10-14T18:09:13.378Z"
   ]
 }
