@@ -14,11 +14,11 @@
     "date": "2026-12-01"
   },
   "latest_track": {
-    "timestamp": "2026-12-20T12:31:32.717Z",
-    "track_name": "Sauvignon Blanc",
+    "timestamp": "2026-12-20T14:08:19.852Z",
+    "track_name": "Jeanne",
     "album_name": "LUX (Complete Works)",
     "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
-    "spotify_url": "https://open.spotify.com/track/76HbQAib8rYB6fPaz57Xh6",
+    "spotify_url": "https://open.spotify.com/track/7CTwREqLgmaxQngztZrJNd",
     "album_url": "https://open.spotify.com/album/3goLwu2fkSSmghikOcVufU"
   },
   "streak_tracks": [
@@ -35,10 +35,18 @@
       "album_name": "LUX (Complete Works)",
       "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
       "spotify_url": "https://open.spotify.com/track/76HbQAib8rYB6fPaz57Xh6"
+    },
+    {
+      "played_at": "2026-12-20T14:08:19.852Z",
+      "track_name": "Jeanne",
+      "album_name": "LUX (Complete Works)",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
+      "spotify_url": "https://open.spotify.com/track/7CTwREqLgmaxQngztZrJNd"
     }
   ],
   "last_successful_run": "2026-12-19T23:01:12.265Z",
   "tracked_timestamps": [
+    "2026-12-20T14:08:19.852Z",
     "2026-12-20T12:31:32.717Z",
     "2026-12-20T12:28:50.117Z",
     "2026-12-15T08:01:19.572Z",
@@ -337,7 +345,6 @@
     "2026-10-15T07:01:53.641Z",
     "2026-10-15T06:58:29.692Z",
     "2026-10-14T20:23:48.368Z",
-    "2026-10-14T20:20:48.301Z",
-    "2026-10-14T20:19:14.097Z"
+    "2026-10-14T20:20:48.301Z"
   ]
 }
