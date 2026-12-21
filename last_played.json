@@ -1,9 +1,6 @@
 {
-  "current_streak": 1,
-  "active_streak": {
-    "start_date": "2026-12-20",
-    "end_date": "2026-12-20"
-  },
+  "current_streak": 0,
+  "active_streak": null,
   "longest_streak": {
     "count": 7,
     "start_date": "2026-11-28",
@@ -21,30 +18,8 @@
     "spotify_url": "https://open.spotify.com/track/7CTwREqLgmaxQngztZrJNd",
     "album_url": "https://open.spotify.com/album/3goLwu2fkSSmghikOcVufU"
   },
-  "streak_tracks": [
-    {
-      "played_at": "2026-12-20T12:28:50.117Z",
-      "track_name": "Focu 'Ranni",
-      "album_name": "LUX (Complete Works)",
-      "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
-      "spotify_url": "https://open.spotify.com/track/3aIGNjFJPjrGpe24OFMSUH"
-    },
-    {
-      "played_at": "2026-12-20T12:31:32.717Z",
-      "track_name": "Sauvignon Blanc",
-      "album_name": "LUX (Complete Works)",
-      "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
-      "spotify_url": "https://open.spotify.com/track/76HbQAib8rYB6fPaz57Xh6"
-    },
-    {
-      "played_at": "2026-12-20T14:08:19.852Z",
-      "track_name": "Jeanne",
-      "album_name": "LUX (Complete Works)",
-      "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
-      "spotify_url": "https://open.spotify.com/track/7CTwREqLgmaxQngztZrJNd"
-    }
-  ],
-  "last_successful_run": "2026-12-20T23:01:00.504Z",
+  "streak_tracks": [],
+  "last_successful_run": "2026-12-21T23:00:58.663Z",
   "tracked_timestamps": [
     "2026-12-20T14:08:19.852Z",
     "2026-12-20T12:31:32.717Z",
