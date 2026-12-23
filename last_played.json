@@ -1,6 +1,9 @@
 {
-  "current_streak": 0,
-  "active_streak": null,
+  "current_streak": 1,
+  "active_streak": {
+    "start_date": "2026-12-23",
+    "end_date": "2026-12-23"
+  },
   "longest_streak": {
     "count": 7,
     "start_date": "2026-11-28",
@@ -11,16 +14,57 @@
     "date": "2026-12-01"
   },
   "latest_track": {
-    "timestamp": "2026-12-20T14:08:19.852Z",
-    "track_name": "Jeanne",
+    "timestamp": "2026-12-23T13:00:57.469Z",
+    "track_name": "Porcelana",
     "album_name": "LUX (Complete Works)",
     "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
-    "spotify_url": "https://open.spotify.com/track/7CTwREqLgmaxQngztZrJNd",
+    "spotify_url": "https://open.spotify.com/track/0LdgA1zbSnRgM29DxxYcu8",
     "album_url": "https://open.spotify.com/album/3goLwu2fkSSmghikOcVufU"
   },
-  "streak_tracks": [],
+  "streak_tracks": [
+    {
+      "played_at": "2026-12-23T12:46:34.869Z",
+      "track_name": "Sexo, Violencia y Llantas",
+      "album_name": "LUX (Complete Works)",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
+      "spotify_url": "https://open.spotify.com/track/3tkwOzZXgstU1DdH4gpaw1"
+    },
+    {
+      "played_at": "2026-12-23T12:48:54.272Z",
+      "track_name": "Sexo, Violencia y Llantas",
+      "album_name": "LUX (Complete Works)",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
+      "spotify_url": "https://open.spotify.com/track/3tkwOzZXgstU1DdH4gpaw1"
+    },
+    {
+      "played_at": "2026-12-23T12:52:45.013Z",
+      "track_name": "Reliquia",
+      "album_name": "LUX (Complete Works)",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
+      "spotify_url": "https://open.spotify.com/track/7s2fbTm6mudP1SZDZR8vci"
+    },
+    {
+      "played_at": "2026-12-23T12:56:49.810Z",
+      "track_name": "Divinize",
+      "album_name": "LUX (Complete Works)",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
+      "spotify_url": "https://open.spotify.com/track/5Doua6JQZzfRgxMW5RWJUB"
+    },
+    {
+      "played_at": "2026-12-23T13:00:57.469Z",
+      "track_name": "Porcelana",
+      "album_name": "LUX (Complete Works)",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
+      "spotify_url": "https://open.spotify.com/track/0LdgA1zbSnRgM29DxxYcu8"
+    }
+  ],
   "last_successful_run": "2026-12-22T23:00:55.070Z",
   "tracked_timestamps": [
+    "2026-12-23T13:00:57.469Z",
+    "2026-12-23T12:56:49.810Z",
+    "2026-12-23T12:52:45.013Z",
+    "2026-12-23T12:48:54.272Z",
+    "2026-12-23T12:46:34.869Z",
     "2026-12-20T14:08:19.852Z",
     "2026-12-20T12:31:32.717Z",
     "2026-12-20T12:28:50.117Z",
@@ -315,11 +359,6 @@
     "2026-10-19T18:50:45.129Z",
     "2026-10-19T18:46:41.836Z",
     "2026-10-19T18:42:26.164Z",
-    "2026-10-16T13:54:37.609Z",
-    "2026-10-15T07:04:14.943Z",
-    "2026-10-15T07:01:53.641Z",
-    "2026-10-15T06:58:29.692Z",
-    "2026-10-14T20:23:48.368Z",
-    "2026-10-14T20:20:48.301Z"
+    "2026-10-16T13:54:37.609Z"
   ]
 }
