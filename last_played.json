@@ -14,11 +14,11 @@
     "date": "2026-12-01"
   },
   "latest_track": {
-    "timestamp": "2026-12-23T14:29:17.344Z",
-    "track_name": "Sauvignon Blanc",
+    "timestamp": "2026-12-23T14:44:20.112Z",
+    "track_name": "Memória",
     "album_name": "LUX (Complete Works)",
     "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
-    "spotify_url": "https://open.spotify.com/track/76HbQAib8rYB6fPaz57Xh6",
+    "spotify_url": "https://open.spotify.com/track/6EeJk2HeGzKA24NDVYokaJ",
     "album_url": "https://open.spotify.com/album/3goLwu2fkSSmghikOcVufU"
   },
   "streak_tracks": [
@@ -245,10 +245,42 @@
       "album_name": "LUX (Complete Works)",
       "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
       "spotify_url": "https://open.spotify.com/track/76HbQAib8rYB6fPaz57Xh6"
+    },
+    {
+      "played_at": "2026-12-23T14:33:09.110Z",
+      "track_name": "Jeanne",
+      "album_name": "LUX (Complete Works)",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
+      "spotify_url": "https://open.spotify.com/track/7CTwREqLgmaxQngztZrJNd"
+    },
+    {
+      "played_at": "2026-12-23T14:36:22.008Z",
+      "track_name": "Novia Robot",
+      "album_name": "LUX (Complete Works)",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
+      "spotify_url": "https://open.spotify.com/track/501aZny32oS5iewdx3e4Eu"
+    },
+    {
+      "played_at": "2026-12-23T14:40:34.236Z",
+      "track_name": "La Rumba Del Perdón",
+      "album_name": "LUX (Complete Works)",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
+      "spotify_url": "https://open.spotify.com/track/3MTrgQB5BtBzbW7pUCHnUo"
+    },
+    {
+      "played_at": "2026-12-23T14:44:20.112Z",
+      "track_name": "Memória",
+      "album_name": "LUX (Complete Works)",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
+      "spotify_url": "https://open.spotify.com/track/6EeJk2HeGzKA24NDVYokaJ"
     }
   ],
   "last_successful_run": "2026-12-22T23:00:55.070Z",
   "tracked_timestamps": [
+    "2026-12-23T14:44:20.112Z",
+    "2026-12-23T14:40:34.236Z",
+    "2026-12-23T14:36:22.008Z",
+    "2026-12-23T14:33:09.110Z",
     "2026-12-23T14:29:17.344Z",
     "2026-12-23T14:26:34.289Z",
     "2026-12-23T14:23:43.508Z",
@@ -544,10 +576,6 @@
     "2026-10-24T17:03:50.830Z",
     "2026-10-24T17:00:53.201Z",
     "2026-10-24T16:59:08.436Z",
-    "2026-10-24T16:56:47.589Z",
-    "2026-10-24T16:53:31.713Z",
-    "2026-10-24T16:50:32.199Z",
-    "2026-10-24T16:46:02.045Z",
-    "2026-10-24T16:41:53.618Z"
+    "2026-10-24T16:56:47.589Z"
   ]
 }
