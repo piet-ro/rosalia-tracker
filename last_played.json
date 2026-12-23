@@ -14,11 +14,11 @@
     "date": "2026-12-01"
   },
   "latest_track": {
-    "timestamp": "2026-12-23T13:57:27.022Z",
-    "track_name": "Divinize",
+    "timestamp": "2026-12-23T14:14:41.849Z",
+    "track_name": "Mundo Nuevo",
     "album_name": "LUX (Complete Works)",
     "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
-    "spotify_url": "https://open.spotify.com/track/5Doua6JQZzfRgxMW5RWJUB",
+    "spotify_url": "https://open.spotify.com/track/1uRF6PMGde0D7uB73bni1d",
     "album_url": "https://open.spotify.com/album/3goLwu2fkSSmghikOcVufU"
   },
   "streak_tracks": [
@@ -175,10 +175,50 @@
       "album_name": "LUX (Complete Works)",
       "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
       "spotify_url": "https://open.spotify.com/track/5Doua6JQZzfRgxMW5RWJUB"
+    },
+    {
+      "played_at": "2026-12-23T14:01:35.659Z",
+      "track_name": "Porcelana",
+      "album_name": "LUX (Complete Works)",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
+      "spotify_url": "https://open.spotify.com/track/0LdgA1zbSnRgM29DxxYcu8"
+    },
+    {
+      "played_at": "2026-12-23T14:06:05.777Z",
+      "track_name": "Mio Cristo Piange Diamanti",
+      "album_name": "LUX (Complete Works)",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
+      "spotify_url": "https://open.spotify.com/track/0zJxp7ndkNCwE2zjfmnnBZ"
+    },
+    {
+      "played_at": "2026-12-23T14:09:05.150Z",
+      "track_name": "Berghain",
+      "album_name": "LUX (Complete Works)",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
+      "spotify_url": "https://open.spotify.com/track/6ZBJc582Szb5UGV3VDgrkh"
+    },
+    {
+      "played_at": "2026-12-23T14:12:21.167Z",
+      "track_name": "La Perla",
+      "album_name": "LUX (Complete Works)",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
+      "spotify_url": "https://open.spotify.com/track/3Vgk7dv0fpyHlyeTZatE31"
+    },
+    {
+      "played_at": "2026-12-23T14:14:41.849Z",
+      "track_name": "Mundo Nuevo",
+      "album_name": "LUX (Complete Works)",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
+      "spotify_url": "https://open.spotify.com/track/1uRF6PMGde0D7uB73bni1d"
     }
   ],
   "last_successful_run": "2026-12-22T23:00:55.070Z",
   "tracked_timestamps": [
+    "2026-12-23T14:14:41.849Z",
+    "2026-12-23T14:12:21.167Z",
+    "2026-12-23T14:09:05.150Z",
+    "2026-12-23T14:06:05.777Z",
+    "2026-12-23T14:01:35.659Z",
     "2026-12-23T13:57:27.022Z",
     "2026-12-23T13:53:23.338Z",
     "2026-12-23T13:49:32.606Z",
@@ -473,11 +513,6 @@
     "2026-10-24T16:33:59.007Z",
     "2026-10-24T16:31:24.378Z",
     "2026-10-21T07:10:16.382Z",
-    "2026-10-21T07:07:16.075Z",
-    "2026-10-21T07:03:54.483Z",
-    "2026-10-21T07:00:55.117Z",
-    "2026-10-21T06:57:16.010Z",
-    "2026-10-21T06:53:45.838Z",
-    "2026-10-21T06:50:57.456Z"
+    "2026-10-21T07:07:16.075Z"
   ]
 }
