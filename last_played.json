@@ -14,11 +14,11 @@
     "date": "2026-12-01"
   },
   "latest_track": {
-    "timestamp": "2026-12-23T14:14:41.849Z",
-    "track_name": "Mundo Nuevo",
+    "timestamp": "2026-12-23T14:29:17.344Z",
+    "track_name": "Sauvignon Blanc",
     "album_name": "LUX (Complete Works)",
     "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
-    "spotify_url": "https://open.spotify.com/track/1uRF6PMGde0D7uB73bni1d",
+    "spotify_url": "https://open.spotify.com/track/76HbQAib8rYB6fPaz57Xh6",
     "album_url": "https://open.spotify.com/album/3goLwu2fkSSmghikOcVufU"
   },
   "streak_tracks": [
@@ -210,10 +210,50 @@
       "album_name": "LUX (Complete Works)",
       "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
       "spotify_url": "https://open.spotify.com/track/1uRF6PMGde0D7uB73bni1d"
+    },
+    {
+      "played_at": "2026-12-23T14:16:26.714Z",
+      "track_name": "De Madrugá",
+      "album_name": "LUX (Complete Works)",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
+      "spotify_url": "https://open.spotify.com/track/6F52Ls9K7a6vNNi0lip9Gm"
+    },
+    {
+      "played_at": "2026-12-23T14:19:24.147Z",
+      "track_name": "Dios Es Un Stalker (versión Francotiradora)",
+      "album_name": "LUX (Complete Works)",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
+      "spotify_url": "https://open.spotify.com/track/55VfayiDkGUTyFE5M3mUFO"
+    },
+    {
+      "played_at": "2026-12-23T14:23:43.508Z",
+      "track_name": "La Yugular",
+      "album_name": "LUX (Complete Works)",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
+      "spotify_url": "https://open.spotify.com/track/08g7n12xuTaZwcwr7dgWLR"
+    },
+    {
+      "played_at": "2026-12-23T14:26:34.289Z",
+      "track_name": "Focu 'Ranni",
+      "album_name": "LUX (Complete Works)",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
+      "spotify_url": "https://open.spotify.com/track/3aIGNjFJPjrGpe24OFMSUH"
+    },
+    {
+      "played_at": "2026-12-23T14:29:17.344Z",
+      "track_name": "Sauvignon Blanc",
+      "album_name": "LUX (Complete Works)",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
+      "spotify_url": "https://open.spotify.com/track/76HbQAib8rYB6fPaz57Xh6"
     }
   ],
   "last_successful_run": "2026-12-22T23:00:55.070Z",
   "tracked_timestamps": [
+    "2026-12-23T14:29:17.344Z",
+    "2026-12-23T14:26:34.289Z",
+    "2026-12-23T14:23:43.508Z",
+    "2026-12-23T14:19:24.147Z",
+    "2026-12-23T14:16:26.714Z",
     "2026-12-23T14:14:41.849Z",
     "2026-12-23T14:12:21.167Z",
     "2026-12-23T14:09:05.150Z",
@@ -508,11 +548,6 @@
     "2026-10-24T16:53:31.713Z",
     "2026-10-24T16:50:32.199Z",
     "2026-10-24T16:46:02.045Z",
-    "2026-10-24T16:41:53.618Z",
-    "2026-10-24T16:37:49.784Z",
-    "2026-10-24T16:33:59.007Z",
-    "2026-10-24T16:31:24.378Z",
-    "2026-10-21T07:10:16.382Z",
-    "2026-10-21T07:07:16.075Z"
+    "2026-10-24T16:41:53.618Z"
   ]
 }
