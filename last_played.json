@@ -1,8 +1,8 @@
 {
-  "current_streak": 1,
+  "current_streak": 2,
   "active_streak": {
     "start_date": "2026-12-23",
-    "end_date": "2026-12-23"
+    "end_date": "2026-12-24"
   },
   "longest_streak": {
     "count": 7,
@@ -14,12 +14,12 @@
     "date": "2026-12-01"
   },
   "latest_track": {
-    "timestamp": "2026-12-23T14:56:35.437Z",
-    "track_name": "Sexo, Violencia y Llantas",
-    "album_name": "LUX (Complete Works)",
-    "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
-    "spotify_url": "https://open.spotify.com/track/3tkwOzZXgstU1DdH4gpaw1",
-    "album_url": "https://open.spotify.com/album/3goLwu2fkSSmghikOcVufU"
+    "timestamp": "2026-12-24T10:44:46.925Z",
+    "track_name": "PIENSO EN TU MIRÁ - Cap.3: Celos",
+    "album_name": "El Mal Querer",
+    "album_art": "https://i.scdn.co/image/ab67616d0000b273b115d8632e69edce1a1da7d8",
+    "spotify_url": "https://open.spotify.com/track/5r8mGKhCDIVWb3AG4hm0l0",
+    "album_url": "https://open.spotify.com/album/355bjCHzRJztCzaG5Za4gq"
   },
   "streak_tracks": [
     {
@@ -287,10 +287,50 @@
       "album_name": "LUX (Complete Works)",
       "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
       "spotify_url": "https://open.spotify.com/track/3tkwOzZXgstU1DdH4gpaw1"
+    },
+    {
+      "played_at": "2026-12-24T10:34:01.128Z",
+      "track_name": "MALAMENTE - Cap.1: Augurio",
+      "album_name": "El Mal Querer",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b273b115d8632e69edce1a1da7d8",
+      "spotify_url": "https://open.spotify.com/track/1B0BQaSRHxhI0AUlItY3LK"
+    },
+    {
+      "played_at": "2026-12-24T10:37:01.574Z",
+      "track_name": "MALAMENTE - Cap.1: Augurio",
+      "album_name": "El Mal Querer",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b273b115d8632e69edce1a1da7d8",
+      "spotify_url": "https://open.spotify.com/track/1B0BQaSRHxhI0AUlItY3LK"
+    },
+    {
+      "played_at": "2026-12-24T10:37:06.318Z",
+      "track_name": "QUE NO SALGA LA LUNA - Cap.2: Boda",
+      "album_name": "El Mal Querer",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b273b115d8632e69edce1a1da7d8",
+      "spotify_url": "https://open.spotify.com/track/6HpgdL4zUpuyXCzvAhgR5a"
+    },
+    {
+      "played_at": "2026-12-24T10:41:32.650Z",
+      "track_name": "QUE NO SALGA LA LUNA - Cap.2: Boda",
+      "album_name": "El Mal Querer",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b273b115d8632e69edce1a1da7d8",
+      "spotify_url": "https://open.spotify.com/track/6HpgdL4zUpuyXCzvAhgR5a"
+    },
+    {
+      "played_at": "2026-12-24T10:44:46.925Z",
+      "track_name": "PIENSO EN TU MIRÁ - Cap.3: Celos",
+      "album_name": "El Mal Querer",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b273b115d8632e69edce1a1da7d8",
+      "spotify_url": "https://open.spotify.com/track/5r8mGKhCDIVWb3AG4hm0l0"
     }
   ],
   "last_successful_run": "2026-12-23T23:00:54.684Z",
   "tracked_timestamps": [
+    "2026-12-24T10:44:46.925Z",
+    "2026-12-24T10:41:32.650Z",
+    "2026-12-24T10:37:06.318Z",
+    "2026-12-24T10:37:01.574Z",
+    "2026-12-24T10:34:01.128Z",
     "2026-12-23T14:56:35.437Z",
     "2026-12-23T14:47:35.521Z",
     "2026-12-23T14:44:20.112Z",
@@ -585,11 +625,6 @@
     "2026-10-24T21:05:47.091Z",
     "2026-10-24T17:32:02.386Z",
     "2026-10-24T17:20:48.254Z",
-    "2026-10-24T17:17:35.492Z",
-    "2026-10-24T17:13:43.721Z",
-    "2026-10-24T17:11:00.769Z",
-    "2026-10-24T17:08:09.759Z",
-    "2026-10-24T17:03:50.830Z",
-    "2026-10-24T17:00:53.201Z"
+    "2026-10-24T17:17:35.492Z"
   ]
 }
