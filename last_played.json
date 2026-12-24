@@ -14,12 +14,12 @@
     "date": "2026-12-01"
   },
   "latest_track": {
-    "timestamp": "2026-12-24T11:22:53.723Z",
-    "track_name": "CHICKEN TERIYAKI",
-    "album_name": "MOTOMAMI +",
-    "album_art": "https://i.scdn.co/image/ab67616d0000b2734494c44870e1de47d6461532",
-    "spotify_url": "https://open.spotify.com/track/5OzQJGSICWovSJI3OFydQ9",
-    "album_url": "https://open.spotify.com/album/3zbiiu3JTibw0esC7eoMXr"
+    "timestamp": "2026-12-24T11:32:50.947Z",
+    "track_name": "Reliquia",
+    "album_name": "LUX",
+    "album_art": "https://i.scdn.co/image/ab67616d0000b27393ee2e2f2dfb7de9befcc164",
+    "spotify_url": "https://open.spotify.com/track/4ORvXsPK9AJmDzm36BYcdy",
+    "album_url": "https://open.spotify.com/album/3SUEJULSGgBDG1j4GQhfYY"
   },
   "streak_tracks": [
     {
@@ -420,10 +420,98 @@
       "album_name": "MOTOMAMI +",
       "album_art": "https://i.scdn.co/image/ab67616d0000b2734494c44870e1de47d6461532",
       "spotify_url": "https://open.spotify.com/track/5OzQJGSICWovSJI3OFydQ9"
+    },
+    {
+      "played_at": "2026-12-24T11:31:32.699Z",
+      "track_name": "SAOKO",
+      "album_name": "MOTOMAMI +",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2734494c44870e1de47d6461532",
+      "spotify_url": "https://open.spotify.com/track/4n1WwhKzKHUX598tvU1wMu"
+    },
+    {
+      "played_at": "2026-12-24T11:31:43.240Z",
+      "track_name": "SAOKO",
+      "album_name": "MOTOMAMI +",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2734494c44870e1de47d6461532",
+      "spotify_url": "https://open.spotify.com/track/4n1WwhKzKHUX598tvU1wMu"
+    },
+    {
+      "played_at": "2026-12-24T11:31:46.452Z",
+      "track_name": "CANDY",
+      "album_name": "MOTOMAMI +",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2734494c44870e1de47d6461532",
+      "spotify_url": "https://open.spotify.com/track/4AIA8hN351mjpB5lXfUsJH"
+    },
+    {
+      "played_at": "2026-12-24T11:31:51.993Z",
+      "track_name": "LA FAMA",
+      "album_name": "MOTOMAMI +",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2734494c44870e1de47d6461532",
+      "spotify_url": "https://open.spotify.com/track/77VjuBo3CJbamC3gzaUzK9"
+    },
+    {
+      "played_at": "2026-12-24T11:31:56.814Z",
+      "track_name": "BULERÍAS",
+      "album_name": "MOTOMAMI +",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2734494c44870e1de47d6461532",
+      "spotify_url": "https://open.spotify.com/track/4kWCCB9VqQpZVewUlgjxGy"
+    },
+    {
+      "played_at": "2026-12-24T11:32:00.658Z",
+      "track_name": "CHICKEN TERIYAKI",
+      "album_name": "MOTOMAMI +",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2734494c44870e1de47d6461532",
+      "spotify_url": "https://open.spotify.com/track/5OzQJGSICWovSJI3OFydQ9"
+    },
+    {
+      "played_at": "2026-12-24T11:32:17.613Z",
+      "track_name": "SAKURA",
+      "album_name": "MOTOMAMI",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b273ac8367a27c0eb7195dc3a58d",
+      "spotify_url": "https://open.spotify.com/track/15pRGUlhmCxtewBs42ui1N"
+    },
+    {
+      "played_at": "2026-12-24T11:32:25.086Z",
+      "track_name": "La Yugular",
+      "album_name": "LUX",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b27393ee2e2f2dfb7de9befcc164",
+      "spotify_url": "https://open.spotify.com/track/7JKpS5rKsKWeVPZ0ojBqv9"
+    },
+    {
+      "played_at": "2026-12-24T11:32:31.314Z",
+      "track_name": "CUUUUuuuuuute",
+      "album_name": "MOTOMAMI +",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2734494c44870e1de47d6461532",
+      "spotify_url": "https://open.spotify.com/track/3lf72csq4o0yPNo6XFkwZO"
+    },
+    {
+      "played_at": "2026-12-24T11:32:40.693Z",
+      "track_name": "CUUUUuuuuuute",
+      "album_name": "MOTOMAMI +",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2734494c44870e1de47d6461532",
+      "spotify_url": "https://open.spotify.com/track/3lf72csq4o0yPNo6XFkwZO"
+    },
+    {
+      "played_at": "2026-12-24T11:32:50.947Z",
+      "track_name": "Reliquia",
+      "album_name": "LUX",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b27393ee2e2f2dfb7de9befcc164",
+      "spotify_url": "https://open.spotify.com/track/4ORvXsPK9AJmDzm36BYcdy"
     }
   ],
   "last_successful_run": "2026-12-23T23:00:54.684Z",
   "tracked_timestamps": [
+    "2026-12-24T11:32:50.947Z",
+    "2026-12-24T11:32:40.693Z",
+    "2026-12-24T11:32:31.314Z",
+    "2026-12-24T11:32:25.086Z",
+    "2026-12-24T11:32:17.613Z",
+    "2026-12-24T11:32:00.658Z",
+    "2026-12-24T11:31:56.814Z",
+    "2026-12-24T11:31:51.993Z",
+    "2026-12-24T11:31:46.452Z",
+    "2026-12-24T11:31:43.240Z",
+    "2026-12-24T11:31:32.699Z",
     "2026-12-24T11:22:53.723Z",
     "2026-12-24T11:22:49.817Z",
     "2026-12-24T11:22:47.176Z",
@@ -712,17 +800,6 @@
     "2026-10-29T07:29:48.033Z",
     "2026-10-29T07:25:56.041Z",
     "2026-10-29T07:23:16.950Z",
-    "2026-10-29T07:23:03.392Z",
-    "2026-10-25T20:34:13.676Z",
-    "2026-10-25T20:31:14.293Z",
-    "2026-10-25T20:29:29.941Z",
-    "2026-10-25T20:27:09.570Z",
-    "2026-10-25T20:23:53.496Z",
-    "2026-10-25T20:19:34.361Z",
-    "2026-10-25T20:15:38.578Z",
-    "2026-10-25T11:28:05.384Z",
-    "2026-10-24T21:43:29.397Z",
-    "2026-10-24T21:39:40.150Z",
-    "2026-10-24T21:36:57.275Z"
+    "2026-10-29T07:23:03.392Z"
   ]
 }
