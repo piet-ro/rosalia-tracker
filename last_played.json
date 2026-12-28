@@ -14,11 +14,11 @@
     "date": "2026-12-01"
   },
   "latest_track": {
-    "timestamp": "2026-12-28T16:43:26.158Z",
-    "track_name": "Berghain",
+    "timestamp": "2026-12-28T17:00:39.788Z",
+    "track_name": "Dios Es Un Stalker (versión Francotiradora)",
     "album_name": "LUX (Complete Works)",
     "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
-    "spotify_url": "https://open.spotify.com/track/6ZBJc582Szb5UGV3VDgrkh",
+    "spotify_url": "https://open.spotify.com/track/55VfayiDkGUTyFE5M3mUFO",
     "album_url": "https://open.spotify.com/album/3goLwu2fkSSmghikOcVufU"
   },
   "streak_tracks": [
@@ -70,10 +70,42 @@
       "album_name": "LUX (Complete Works)",
       "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
       "spotify_url": "https://open.spotify.com/track/6ZBJc582Szb5UGV3VDgrkh"
+    },
+    {
+      "played_at": "2026-12-28T16:46:42.063Z",
+      "track_name": "La Perla",
+      "album_name": "LUX (Complete Works)",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
+      "spotify_url": "https://open.spotify.com/track/3Vgk7dv0fpyHlyeTZatE31"
+    },
+    {
+      "played_at": "2026-12-28T16:49:02.893Z",
+      "track_name": "Mundo Nuevo",
+      "album_name": "LUX (Complete Works)",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
+      "spotify_url": "https://open.spotify.com/track/1uRF6PMGde0D7uB73bni1d"
+    },
+    {
+      "played_at": "2026-12-28T16:50:47.774Z",
+      "track_name": "De Madrugá",
+      "album_name": "LUX (Complete Works)",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
+      "spotify_url": "https://open.spotify.com/track/6F52Ls9K7a6vNNi0lip9Gm"
+    },
+    {
+      "played_at": "2026-12-28T17:00:39.788Z",
+      "track_name": "Dios Es Un Stalker (versión Francotiradora)",
+      "album_name": "LUX (Complete Works)",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
+      "spotify_url": "https://open.spotify.com/track/55VfayiDkGUTyFE5M3mUFO"
     }
   ],
   "last_successful_run": "2026-12-27T23:00:51.873Z",
   "tracked_timestamps": [
+    "2026-12-28T17:00:39.788Z",
+    "2026-12-28T16:50:47.774Z",
+    "2026-12-28T16:49:02.893Z",
+    "2026-12-28T16:46:42.063Z",
     "2026-12-28T16:43:26.158Z",
     "2026-12-28T16:40:26.840Z",
     "2026-12-28T16:35:56.612Z",
@@ -369,10 +401,6 @@
     "2026-10-31T16:37:36.067Z",
     "2026-10-31T16:34:37.203Z",
     "2026-10-31T16:30:07.508Z",
-    "2026-10-31T16:25:59.409Z",
-    "2026-10-31T16:21:56.158Z",
-    "2026-10-31T16:18:05.887Z",
-    "2026-10-29T07:53:14.712Z",
-    "2026-10-29T07:44:14.716Z"
+    "2026-10-31T16:25:59.409Z"
   ]
 }
