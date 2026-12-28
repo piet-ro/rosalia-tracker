@@ -1,6 +1,9 @@
 {
-  "current_streak": 0,
-  "active_streak": null,
+  "current_streak": 1,
+  "active_streak": {
+    "start_date": "2026-12-28",
+    "end_date": "2026-12-28"
+  },
   "longest_streak": {
     "count": 7,
     "start_date": "2026-11-28",
@@ -11,16 +14,41 @@
     "date": "2026-12-01"
   },
   "latest_track": {
-    "timestamp": "2026-12-24T11:32:50.947Z",
+    "timestamp": "2026-12-28T16:27:44.276Z",
     "track_name": "Reliquia",
-    "album_name": "LUX",
-    "album_art": "https://i.scdn.co/image/ab67616d0000b27393ee2e2f2dfb7de9befcc164",
-    "spotify_url": "https://open.spotify.com/track/4ORvXsPK9AJmDzm36BYcdy",
-    "album_url": "https://open.spotify.com/album/3SUEJULSGgBDG1j4GQhfYY"
+    "album_name": "LUX (Complete Works)",
+    "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
+    "spotify_url": "https://open.spotify.com/track/7s2fbTm6mudP1SZDZR8vci",
+    "album_url": "https://open.spotify.com/album/3goLwu2fkSSmghikOcVufU"
   },
-  "streak_tracks": [],
+  "streak_tracks": [
+    {
+      "played_at": "2026-12-28T16:21:36.042Z",
+      "track_name": "Sexo, Violencia y Llantas",
+      "album_name": "LUX (Complete Works)",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
+      "spotify_url": "https://open.spotify.com/track/3tkwOzZXgstU1DdH4gpaw1"
+    },
+    {
+      "played_at": "2026-12-28T16:23:53.472Z",
+      "track_name": "Sexo, Violencia y Llantas",
+      "album_name": "LUX (Complete Works)",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
+      "spotify_url": "https://open.spotify.com/track/3tkwOzZXgstU1DdH4gpaw1"
+    },
+    {
+      "played_at": "2026-12-28T16:27:44.276Z",
+      "track_name": "Reliquia",
+      "album_name": "LUX (Complete Works)",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
+      "spotify_url": "https://open.spotify.com/track/7s2fbTm6mudP1SZDZR8vci"
+    }
+  ],
   "last_successful_run": "2026-12-27T23:00:51.873Z",
   "tracked_timestamps": [
+    "2026-12-28T16:27:44.276Z",
+    "2026-12-28T16:23:53.472Z",
+    "2026-12-28T16:21:36.042Z",
     "2026-12-24T11:32:50.947Z",
     "2026-12-24T11:32:40.693Z",
     "2026-12-24T11:32:31.314Z",
@@ -317,9 +345,6 @@
     "2026-10-29T07:40:59.143Z",
     "2026-10-29T07:37:13.383Z",
     "2026-10-29T07:33:00.883Z",
-    "2026-10-29T07:29:48.033Z",
-    "2026-10-29T07:25:56.041Z",
-    "2026-10-29T07:23:16.950Z",
-    "2026-10-29T07:23:03.392Z"
+    "2026-10-29T07:29:48.033Z"
   ]
 }
