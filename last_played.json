@@ -1,8 +1,8 @@
 {
-  "current_streak": 1,
+  "current_streak": 2,
   "active_streak": {
     "start_date": "2026-12-28",
-    "end_date": "2026-12-28"
+    "end_date": "2026-12-29"
   },
   "longest_streak": {
     "count": 7,
@@ -14,11 +14,11 @@
     "date": "2026-12-01"
   },
   "latest_track": {
-    "timestamp": "2026-12-28T17:00:39.788Z",
-    "track_name": "Dios Es Un Stalker (versión Francotiradora)",
+    "timestamp": "2026-12-29T10:00:46.167Z",
+    "track_name": "La Yugular",
     "album_name": "LUX (Complete Works)",
     "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
-    "spotify_url": "https://open.spotify.com/track/55VfayiDkGUTyFE5M3mUFO",
+    "spotify_url": "https://open.spotify.com/track/08g7n12xuTaZwcwr7dgWLR",
     "album_url": "https://open.spotify.com/album/3goLwu2fkSSmghikOcVufU"
   },
   "streak_tracks": [
@@ -98,10 +98,34 @@
       "album_name": "LUX (Complete Works)",
       "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
       "spotify_url": "https://open.spotify.com/track/55VfayiDkGUTyFE5M3mUFO"
+    },
+    {
+      "played_at": "2026-12-29T09:56:24.644Z",
+      "track_name": "Dios Es Un Stalker (versión Francotiradora)",
+      "album_name": "LUX (Complete Works)",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
+      "spotify_url": "https://open.spotify.com/track/55VfayiDkGUTyFE5M3mUFO"
+    },
+    {
+      "played_at": "2026-12-29T09:56:26.612Z",
+      "track_name": "La Yugular",
+      "album_name": "LUX (Complete Works)",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
+      "spotify_url": "https://open.spotify.com/track/08g7n12xuTaZwcwr7dgWLR"
+    },
+    {
+      "played_at": "2026-12-29T10:00:46.167Z",
+      "track_name": "La Yugular",
+      "album_name": "LUX (Complete Works)",
+      "album_art": "https://i.scdn.co/image/ab67616d0000b2734ccc50918aa0cb5072773045",
+      "spotify_url": "https://open.spotify.com/track/08g7n12xuTaZwcwr7dgWLR"
     }
   ],
   "last_successful_run": "2026-12-28T23:00:56.335Z",
   "tracked_timestamps": [
+    "2026-12-29T10:00:46.167Z",
+    "2026-12-29T09:56:26.612Z",
+    "2026-12-29T09:56:24.644Z",
     "2026-12-28T17:00:39.788Z",
     "2026-12-28T16:50:47.774Z",
     "2026-12-28T16:49:02.893Z",
@@ -398,9 +422,6 @@
     "2026-10-31T16:44:56.408Z",
     "2026-10-31T16:43:12.005Z",
     "2026-10-31T16:40:51.606Z",
-    "2026-10-31T16:37:36.067Z",
-    "2026-10-31T16:34:37.203Z",
-    "2026-10-31T16:30:07.508Z",
-    "2026-10-31T16:25:59.409Z"
+    "2026-10-31T16:37:36.067Z"
   ]
 }
